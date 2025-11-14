@@ -1,0 +1,551 @@
+product_id,product_name,category,unit_price,available_stock,active,cost
+PROD00001,Electronics Item 001,Electronics,365.18,406,Y,223.79
+PROD00002,Books Item 002,Books & Media,27.16,270,Y,13.65
+PROD00003,Fashion Item 003,Fashion,28.94,474,Y,15.22
+PROD00004,Home Item 004,Home & Kitchen,76.17,188,Y,52.73
+PROD00005,Fashion Item 005,Fashion,84.95,224,Y,47.76
+PROD00006,Fashion Item 006,Fashion,75.63,27,Y,34.87
+PROD00007,Home Item 007,Home & Kitchen,48.85,359,Y,24.66
+PROD00008,Electronics Item 008,Electronics,279.98,64,Y,149.96
+PROD00009,Sports Item 009,Sports & Outdoors,179.26,339,Y,125.46
+PROD00010,Electronics Item 010,Electronics,352.54,395,Y,185.32
+PROD00011,Toys Item 011,Toys & Games,68.62,124,N,31.33
+PROD00012,Home Item 012,Home & Kitchen,104.48,313,Y,60.41
+PROD00013,Toys Item 013,Toys & Games,43.52,165,Y,20.49
+PROD00014,Books Item 014,Books & Media,42.17,211,Y,21.87
+PROD00015,Electronics Item 015,Electronics,243.72,274,Y,170.14
+PROD00016,Electronics Item 016,Electronics,526.34,139,Y,329.57
+PROD00017,Groceries Item 017,Groceries,23.77,402,Y,11.0
+PROD00018,Beauty Item 018,Beauty & Health,44.49,209,Y,25.01
+PROD00019,Sports Item 019,Sports & Outdoors,131.92,241,Y,65.02
+PROD00020,Electronics Item 020,Electronics,251.19,411,Y,120.76
+PROD00021,Home Item 021,Home & Kitchen,124.79,129,Y,74.47
+PROD00022,Beauty Item 022,Beauty & Health,66.65,237,Y,38.42
+PROD00023,Books Item 023,Books & Media,25.51,496,Y,16.22
+PROD00024,Home Item 024,Home & Kitchen,112.83,211,Y,75.94
+PROD00025,Toys Item 025,Toys & Games,39.5,75,Y,20.21
+PROD00026,Sports Item 026,Sports & Outdoors,114.68,156,Y,78.07
+PROD00027,Electronics Item 027,Electronics,411.17,478,Y,238.27
+PROD00028,Home Item 028,Home & Kitchen,128.25,384,Y,66.01
+PROD00029,Home Item 029,Home & Kitchen,101.33,408,Y,67.02
+PROD00030,Fashion Item 030,Fashion,37.52,141,Y,17.22
+PROD00031,Sports Item 031,Sports & Outdoors,257.53,422,Y,151.91
+PROD00032,Fashion Item 032,Fashion,101.41,208,Y,63.93
+PROD00033,Home Item 033,Home & Kitchen,108.16,401,Y,56.24
+PROD00034,Sports Item 034,Sports & Outdoors,131.63,442,Y,87.65
+PROD00035,Sports Item 035,Sports & Outdoors,129.11,119,Y,65.86
+PROD00036,Beauty Item 036,Beauty & Health,58.23,470,N,38.43
+PROD00037,Beauty Item 037,Beauty & Health,54.55,323,,25.62
+PROD00038,Home Item 038,Home & Kitchen,102.87,370,Y,50.4
+PROD00039,Sports Item 039,Sports & Outdoors,125.64,383,Y,68.5
+PROD00040,Fashion Item 040,Fashion,67.18,100,Y,44.57
+PROD00041,Fashion Item 041,Fashion,63.55,377,N,30.89
+PROD00042,Electronics Item 042,Electronics,219.15,122,Y,146.58
+PROD00043,Sports Item 043,Sports & Outdoors,135.13,150,Y,68.57
+PROD00044,Sports Item 044,Sports & Outdoors,103.06,75,Y,58.04
+PROD00045,Fashion Item 045,Fashion,82.85,106,Y,44.59
+PROD00046,Books Item 046,Books & Media,66.41,489,Y,31.85
+PROD00047,Books Item 047,Books & Media,12.51,177,Y,8.58
+PROD00048,Electronics Item 048,Electronics,283.51,205,Y,158.64
+PROD00049,Sports Item 049,Sports & Outdoors,104.95,250,Y,65.34
+PROD00050,Fashion Item 050,Fashion,99.63,362,Y,59.16
+PROD00051,Groceries Item 051,Groceries,16.75,295,Y,9.64
+PROD00052,Home Item 052,Home & Kitchen,81.25,277,Y,49.09
+PROD00053,Home Item 053,Home & Kitchen,95.13,421,Y,64.17
+PROD00054,Fashion Item 054,Fashion,78.5,258,Y,49.05
+PROD00055,Home Item 055,Home & Kitchen,93.36,389,Y,54.44
+PROD00056,Sports Item 056,Sports & Outdoors,122.27,457,Y,74.74
+PROD00057,Beauty Item 057,Beauty & Health,44.84,344,N,26.98
+PROD00058,Home Item 058,Home & Kitchen,129.7,36,Y,72.41
+PROD00059,Beauty Item 059,Beauty & Health,41.99,146,Y,25.45
+PROD00060,Books Item 060,Books & Media,37.8,316,Y,21.2
+PROD00061,Toys Item 061,Toys & Games,44.97,249,Y,28.75
+PROD00062,Beauty Item 062,Beauty & Health,63.33,156,Y,43.84
+PROD00063,Home Item 063,Home & Kitchen,63.7,181,Y,43.95
+PROD00064,Electronics Item 064,Electronics,240.9,57,Y,157.83
+PROD00065,Books Item 065,Books & Media,40.84,132,N,24.52
+PROD00066,Toys Item 066,Toys & Games,30.72,395,Y,19.58
+PROD00067,Beauty Item 067,Beauty & Health,48.45,24,Y,23.96
+PROD00068,Books Item 068,Books & Media,31.5,421,Y,17.95
+PROD00069,Electronics Item 069,Electronics,369.72,182,Y,190.16
+PROD00070,Sports Item 070,Sports & Outdoors,67.11,407,Y,30.26
+PROD00071,Home Item 071,Home & Kitchen,87.2,142,Y,60.31
+PROD00072,Electronics Item 072,Electronics,207.51,417,Y,138.19
+PROD00073,Beauty Item 073,Beauty & Health,47.84,294,Y,27.67
+PROD00074,Fashion Item 074,Fashion,111.79,428,Y,57.41
+PROD00075,Groceries Item 075,Groceries,18.03,49,Y,11.24
+PROD00076,Fashion Item 076,Fashion,88.17,402,Y,49.26
+PROD00077,Books Item 077,Books & Media,35.42,149,Y,23.05
+PROD00078,Toys Item 078,Toys & Games,30.35,192,Y,21.24
+PROD00079,Sports Item 079,Sports & Outdoors,148.76,41,Y,79.92
+PROD00080,Groceries Item 080,Groceries,7.74,477,Y,3.96
+PROD00081,Fashion Item 081,Fashion,43.41,327,Y,22.44
+PROD00082,Fashion Item 082,Fashion,64.28,490,,30.43
+PROD00083,Electronics Item 083,Electronics,266.74,292,Y,146.31
+PROD00084,Home Item 084,Home & Kitchen,97.47,95,Y,44.29
+PROD00085,Books Item 085,Books & Media,46.3,181,N,22.16
+PROD00086,Beauty Item 086,Beauty & Health,48.78,231,Y,25.26
+PROD00087,Fashion Item 087,Fashion,83.34,90,Y,40.83
+PROD00088,Home Item 088,Home & Kitchen,78.13,467,Y,49.46
+PROD00089,Beauty Item 089,Beauty & Health,44.09,479,Y,21.0
+PROD00090,Toys Item 090,Toys & Games,62.26,290,Y,41.5
+PROD00091,Home Item 091,Home & Kitchen,61.75,300,Y,31.2
+PROD00092,Toys Item 092,Toys & Games,54.21,357,Y,25.87
+PROD00093,Sports Item 093,Sports & Outdoors,98.77,345,Y,44.7
+PROD00094,Toys Item 094,Toys & Games,54.49,50,Y,34.26
+PROD00095,Home Item 095,Home & Kitchen,99.02,275,Y,50.91
+PROD00096,Sports Item 096,Sports & Outdoors,93.89,393,Y,54.21
+PROD00097,Electronics Item 097,Electronics,232.48,407,Y,111.1
+PROD00098,Fashion Item 098,Fashion,75.26,306,Y,52.41
+PROD00099,Toys Item 099,Toys & Games,74.12,450,Y,35.68
+PROD00100,Sports Item 100,Sports & Outdoors,146.98,301,Y,81.28
+PROD00101,Home Item 101,Home & Kitchen,90.97,203,Y,60.31
+PROD00102,Books Item 102,Books & Media,26.88,232,Y,13.74
+PROD00103,Electronics Item 103,Electronics,361.32,351,Y,186.71
+PROD00104,Sports Item 104,Sports & Outdoors,164.3,445,Y,107.14
+PROD00105,Groceries Item 105,Groceries,20.55,130,Y,10.65
+PROD00106,Beauty Item 106,Beauty & Health,39.26,160,Y,17.7
+PROD00107,Books Item 107,Books & Media,24.91,332,Y,13.87
+PROD00108,Sports Item 108,Sports & Outdoors,88.16,386,Y,39.95
+PROD00109,Toys Item 109,Toys & Games,64.53,211,Y,43.72
+PROD00110,Sports Item 110,Sports & Outdoors,90.43,328,Y,55.2
+PROD00111,Sports Item 111,Sports & Outdoors,104.02,23,Y,61.97
+PROD00112,Home Item 112,Home & Kitchen,130.42,160,Y,65.26
+PROD00113,Toys Item 113,Toys & Games,66.94,478,N,41.84
+PROD00114,Home Item 114,Home & Kitchen,77.4,296,Y,47.93
+PROD00115,Groceries Item 115,Groceries,10.67,436,Y,4.96
+PROD00116,Home Item 116,Home & Kitchen,99.26,124,Y,66.53
+PROD00117,Home Item 117,Home & Kitchen,114.59,159,Y,68.16
+PROD00118,Books Item 118,Books & Media,23.19,487,Y,15.03
+PROD00119,Home Item 119,Home & Kitchen,113.08,498,Y,58.32
+PROD00120,Fashion Item 120,Fashion,56.13,440,Y,26.97
+PROD00121,Toys Item 121,Toys & Games,38.64,172,Y,24.17
+PROD00122,Electronics Item 122,Electronics,326.3,404,Y,211.6
+PROD00123,Electronics Item 123,Electronics,276.36,240,,151.03
+PROD00124,Beauty Item 124,Beauty & Health,47.05,425,Y,21.45
+PROD00125,Home Item 125,Home & Kitchen,105.06,428,Y,68.77
+PROD00126,Home Item 126,Home & Kitchen,56.47,228,Y,28.32
+PROD00127,Electronics Item 127,Electronics,285.38,166,Y,152.61
+PROD00128,Fashion Item 128,Fashion,66.35,487,Y,40.28
+PROD00129,Home Item 129,Home & Kitchen,115.3,236,Y,54.77
+PROD00130,Electronics Item 130,Electronics,377.66,227,Y,176.74
+PROD00131,Sports Item 131,Sports & Outdoors,95.82,339,Y,43.73
+PROD00132,Sports Item 132,Sports & Outdoors,115.19,469,Y,78.23
+PROD00133,Electronics Item 133,Electronics,358.69,82,Y,189.33
+PROD00134,Home Item 134,Home & Kitchen,89.31,492,Y,54.94
+PROD00135,Books Item 135,Books & Media,22.25,222,Y,15.52
+PROD00136,Sports Item 136,Sports & Outdoors,118.7,32,Y,73.28
+PROD00137,Fashion Item 137,Fashion,71.43,168,Y,41.52
+PROD00138,Beauty Item 138,Beauty & Health,34.27,241,Y,19.88
+PROD00139,Home Item 139,Home & Kitchen,109.12,344,Y,59.39
+PROD00140,Books Item 140,Books & Media,29.06,291,Y,17.43
+PROD00141,Groceries Item 141,Groceries,18.61,85,Y,12.84
+PROD00142,Groceries Item 142,Groceries,14.61,254,Y,9.45
+PROD00143,Home Item 143,Home & Kitchen,137.86,131,,76.66
+PROD00144,Home Item 144,Home & Kitchen,103.44,149,Y,55.15
+PROD00145,Electronics Item 145,Electronics,381.08,361,Y,255.66
+PROD00146,Home Item 146,Home & Kitchen,109.01,405,Y,52.76
+PROD00147,Fashion Item 147,Fashion,61.89,94,Y,41.0
+PROD00148,Sports Item 148,Sports & Outdoors,127.39,309,Y,65.45
+PROD00149,Home Item 149,Home & Kitchen,80.52,222,N,50.64
+PROD00150,Groceries Item 150,Groceries,24.75,181,N,16.13
+PROD00151,Electronics Item 151,Electronics,358.03,362,Y,203.81
+PROD00152,Electronics Item 152,Electronics,254.28,139,Y,126.65
+PROD00153,Books Item 153,Books & Media,38.73,387,Y,25.61
+PROD00154,Toys Item 154,Toys & Games,53.14,212,Y,28.8
+PROD00155,Fashion Item 155,Fashion,80.56,65,Y,42.71
+PROD00156,Sports Item 156,Sports & Outdoors,73.09,400,Y,42.21
+PROD00157,Home Item 157,Home & Kitchen,123.12,428,Y,68.8
+PROD00158,Electronics Item 158,Electronics,354.45,290,Y,220.03
+PROD00159,Beauty Item 159,Beauty & Health,34.85,367,Y,16.88
+PROD00160,Fashion Item 160,Fashion,71.97,90,Y,40.23
+PROD00161,Sports Item 161,Sports & Outdoors,165.06,182,Y,111.07
+PROD00162,Home Item 162,Home & Kitchen,81.2,187,Y,37.27
+PROD00163,Sports Item 163,Sports & Outdoors,103.07,386,Y,58.17
+PROD00164,Toys Item 164,Toys & Games,52.19,188,Y,32.1
+PROD00165,Electronics Item 165,Electronics,325.59,369,N,218.77
+PROD00166,Electronics Item 166,Electronics,399.45,167,Y,239.05
+PROD00167,Fashion Item 167,Fashion,73.3,308,Y,48.09
+PROD00168,Toys Item 168,Toys & Games,52.18,120,Y,26.39
+PROD00169,Sports Item 169,Sports & Outdoors,128.67,288,Y,69.25
+PROD00170,Toys Item 170,Toys & Games,80.35,58,Y,55.08
+PROD00171,Fashion Item 171,Fashion,76.39,372,Y,51.3
+PROD00172,Home Item 172,Home & Kitchen,92.8,33,Y,54.7
+PROD00173,Beauty Item 173,Beauty & Health,42.41,499,Y,24.13
+PROD00174,Home Item 174,Home & Kitchen,100.74,422,Y,56.69
+PROD00175,Toys Item 175,Toys & Games,68.82,297,Y,31.98
+PROD00176,Home Item 176,Home & Kitchen,77.92,456,Y,52.45
+PROD00177,Home Item 177,Home & Kitchen,114.27,408,Y,74.79
+PROD00178,Beauty Item 178,Beauty & Health,43.71,88,Y,24.66
+PROD00179,Beauty Item 179,Beauty & Health,45.38,377,Y,23.59
+PROD00180,Sports Item 180,Sports & Outdoors,196.05,201,Y,105.03
+PROD00181,Fashion Item 181,Fashion,76.93,430,Y,36.99
+PROD00182,Groceries Item 182,Groceries,12.09,434,Y,7.62
+PROD00183,Books Item 183,Books & Media,31.22,478,Y,18.39
+PROD00184,Books Item 184,Books & Media,35.8,236,Y,18.21
+PROD00185,Sports Item 185,Sports & Outdoors,140.22,112,,84.94
+PROD00186,Sports Item 186,Sports & Outdoors,60.12,80,Y,41.77
+PROD00187,Sports Item 187,Sports & Outdoors,36.84,99,Y,17.71
+PROD00188,Fashion Item 188,Fashion,64.84,496,Y,36.61
+PROD00189,Fashion Item 189,Fashion,73.03,301,Y,41.89
+PROD00190,Sports Item 190,Sports & Outdoors,130.92,188,Y,64.37
+PROD00191,Electronics Item 191,Electronics,285.01,235,Y,166.13
+PROD00192,Electronics Item 192,Electronics,378.81,102,Y,227.85
+PROD00193,Books Item 193,Books & Media,37.04,293,Y,18.13
+PROD00194,Electronics Item 194,Electronics,191.23,224,N,93.45
+PROD00195,Beauty Item 195,Beauty & Health,25.88,403,Y,17.19
+PROD00196,Sports Item 196,Sports & Outdoors,131.8,30,Y,69.57
+PROD00197,Home Item 197,Home & Kitchen,114.43,467,Y,69.53
+PROD00198,Books Item 198,Books & Media,23.61,49,Y,14.32
+PROD00199,Home Item 199,Home & Kitchen,46.25,220,N,30.52
+PROD00200,Books Item 200,Books & Media,28.06,183,Y,17.82
+PROD00201,Toys Item 201,Toys & Games,60.68,364,Y,40.06
+PROD00202,Home Item 202,Home & Kitchen,88.39,335,N,53.59
+PROD00203,Electronics Item 203,Electronics,405.17,114,Y,227.85
+PROD00204,Home Item 204,Home & Kitchen,102.94,255,Y,56.45
+PROD00205,Fashion Item 205,Fashion,53.36,276,Y,29.07
+PROD00206,Home Item 206,Home & Kitchen,81.12,242,Y,44.99
+PROD00207,Groceries Item 207,Groceries,15.17,30,Y,7.32
+PROD00208,Home Item 208,Home & Kitchen,86.8,105,Y,48.26
+PROD00209,Books Item 209,Books & Media,14.83,261,Y,8.12
+PROD00210,Electronics Item 210,Electronics,339.68,145,Y,155.79
+PROD00211,Groceries Item 211,Groceries,11.81,281,Y,6.13
+PROD00212,Home Item 212,Home & Kitchen,85.51,98,Y,54.55
+PROD00213,Fashion Item 213,Fashion,47.11,373,Y,28.01
+PROD00214,Beauty Item 214,Beauty & Health,63.39,110,Y,41.3
+PROD00215,Electronics Item 215,Electronics,371.06,331,Y,217.32
+PROD00216,Books Item 216,Books & Media,42.49,421,Y,28.19
+PROD00217,Home Item 217,Home & Kitchen,88.27,192,Y,57.29
+PROD00218,Beauty Item 218,Beauty & Health,52.91,86,Y,25.11
+PROD00219,Beauty Item 219,Beauty & Health,47.98,22,Y,33.31
+PROD00220,Sports Item 220,Sports & Outdoors,101.65,193,Y,46.12
+PROD00221,Electronics Item 221,Electronics,296.32,75,Y,177.56
+PROD00222,Electronics Item 222,Electronics,370.9,443,Y,240.39
+PROD00223,Electronics Item 223,Electronics,235.43,487,Y,125.48
+PROD00224,Home Item 224,Home & Kitchen,120.32,490,Y,72.15
+PROD00225,Electronics Item 225,Electronics,334.17,462,Y,180.63
+PROD00226,Groceries Item 226,Groceries,20.2,301,Y,9.4
+PROD00227,Beauty Item 227,Beauty & Health,49.59,176,Y,22.42
+PROD00228,Sports Item 228,Sports & Outdoors,74.75,234,N,35.41
+PROD00229,Fashion Item 229,Fashion,64.86,144,Y,30.78
+PROD00230,Home Item 230,Home & Kitchen,120.91,423,N,72.88
+PROD00231,Beauty Item 231,Beauty & Health,46.83,229,Y,27.23
+PROD00232,Home Item 232,Home & Kitchen,95.42,204,Y,53.8
+PROD00233,Fashion Item 233,Fashion,67.72,351,Y,42.19
+PROD00234,Fashion Item 234,Fashion,34.21,199,N,15.54
+PROD00235,Beauty Item 235,Beauty & Health,58.77,191,Y,30.43
+PROD00236,Groceries Item 236,Groceries,4.0,129,Y,2.58
+PROD00237,Home Item 237,Home & Kitchen,129.27,52,Y,87.58
+PROD00238,Beauty Item 238,Beauty & Health,40.97,38,Y,22.93
+PROD00239,Electronics Item 239,Electronics,358.44,213,Y,168.6
+PROD00240,Fashion Item 240,Fashion,32.93,497,Y,21.39
+PROD00241,Toys Item 241,Toys & Games,66.49,145,Y,44.63
+PROD00242,Electronics Item 242,Electronics,369.6,327,Y,204.54
+PROD00243,Sports Item 243,Sports & Outdoors,135.62,175,Y,69.28
+PROD00244,Fashion Item 244,Fashion,32.26,165,Y,14.87
+PROD00245,Electronics Item 245,Electronics,257.44,98,Y,153.89
+PROD00246,Groceries Item 246,Groceries,17.33,290,N,11.74
+PROD00247,Fashion Item 247,Fashion,85.11,336,Y,52.72
+PROD00248,Toys Item 248,Toys & Games,41.91,188,Y,22.18
+PROD00249,Fashion Item 249,Fashion,49.74,272,Y,30.38
+PROD00250,Groceries Item 250,Groceries,16.93,248,Y,11.14
+PROD00251,Home Item 251,Home & Kitchen,155.28,150,Y,88.35
+PROD00252,Fashion Item 252,Fashion,54.28,352,Y,35.55
+PROD00253,Toys Item 253,Toys & Games,49.79,285,Y,27.28
+PROD00254,Fashion Item 254,Fashion,56.23,51,Y,30.2
+PROD00255,Fashion Item 255,Fashion,63.11,256,Y,37.6
+PROD00256,Groceries Item 256,Groceries,22.22,206,Y,12.58
+PROD00257,Beauty Item 257,Beauty & Health,44.35,402,Y,30.79
+PROD00258,Sports Item 258,Sports & Outdoors,196.15,167,Y,113.59
+PROD00259,Sports Item 259,Sports & Outdoors,123.5,478,N,67.47
+PROD00260,Books Item 260,Books & Media,38.48,315,N,21.12
+PROD00261,Books Item 261,Books & Media,25.77,82,Y,15.13
+PROD00262,Beauty Item 262,Beauty & Health,30.79,213,Y,16.59
+PROD00263,Home Item 263,Home & Kitchen,93.6,444,Y,59.04
+PROD00264,Electronics Item 264,Electronics,365.56,142,N,199.29
+PROD00265,Sports Item 265,Sports & Outdoors,98.16,358,Y,53.6
+PROD00266,Books Item 266,Books & Media,37.01,396,Y,22.36
+PROD00267,Fashion Item 267,Fashion,57.03,352,Y,26.53
+PROD00268,Electronics Item 268,Electronics,235.57,63,Y,144.6
+PROD00269,Home Item 269,Home & Kitchen,151.82,199,Y,87.49
+PROD00270,Beauty Item 270,Beauty & Health,35.69,187,Y,20.1
+PROD00271,Books Item 271,Books & Media,24.24,185,Y,15.27
+PROD00272,Electronics Item 272,Electronics,379.59,441,Y,242.77
+PROD00273,Sports Item 273,Sports & Outdoors,110.67,22,Y,73.22
+PROD00274,Toys Item 274,Toys & Games,40.58,278,Y,22.06
+PROD00275,Groceries Item 275,Groceries,11.63,491,Y,6.18
+PROD00276,Electronics Item 276,Electronics,480.83,440,Y,302.24
+PROD00277,Groceries Item 277,Groceries,18.43,311,Y,10.97
+PROD00278,Sports Item 278,Sports & Outdoors,143.13,499,Y,87.02
+PROD00279,Toys Item 279,Toys & Games,59.09,213,Y,34.8
+PROD00280,Electronics Item 280,Electronics,357.27,313,Y,229.79
+PROD00281,Beauty Item 281,Beauty & Health,40.41,281,Y,20.1
+PROD00282,Sports Item 282,Sports & Outdoors,124.39,42,Y,73.26
+PROD00283,Home Item 283,Home & Kitchen,47.74,39,Y,23.37
+PROD00284,Fashion Item 284,Fashion,82.38,450,Y,45.46
+PROD00285,Beauty Item 285,Beauty & Health,40.31,103,N,24.83
+PROD00286,Beauty Item 286,Beauty & Health,31.69,190,Y,18.17
+PROD00287,Electronics Item 287,Electronics,337.2,319,Y,183.74
+PROD00288,Fashion Item 288,Fashion,61.85,296,Y,41.52
+PROD00289,Home Item 289,Home & Kitchen,118.16,266,Y,76.0
+PROD00290,Groceries Item 290,Groceries,14.79,490,Y,8.6
+PROD00291,Groceries Item 291,Groceries,11.51,397,Y,7.91
+PROD00292,Home Item 292,Home & Kitchen,94.72,472,Y,52.67
+PROD00293,Electronics Item 293,Electronics,442.32,336,Y,286.19
+PROD00294,Home Item 294,Home & Kitchen,119.05,489,Y,58.57
+PROD00295,Beauty Item 295,Beauty & Health,51.84,308,Y,27.03
+PROD00296,Books Item 296,Books & Media,36.07,280,N,19.28
+PROD00297,Beauty Item 297,Beauty & Health,52.78,411,Y,25.15
+PROD00298,Electronics Item 298,Electronics,248.48,437,Y,142.99
+PROD00299,Electronics Item 299,Electronics,386.27,52,Y,192.39
+PROD00300,Home Item 300,Home & Kitchen,123.42,457,Y,75.11
+PROD00301,Books Item 301,Books & Media,37.59,351,Y,18.7
+PROD00302,Sports Item 302,Sports & Outdoors,88.89,450,Y,42.75
+PROD00303,Beauty Item 303,Beauty & Health,39.39,363,Y,27.27
+PROD00304,Home Item 304,Home & Kitchen,79.81,464,Y,49.05
+PROD00305,Groceries Item 305,Groceries,13.28,152,Y,9.09
+PROD00306,Fashion Item 306,Fashion,73.29,110,Y,41.96
+PROD00307,Books Item 307,Books & Media,29.42,113,Y,13.48
+PROD00308,Books Item 308,Books & Media,29.42,141,Y,17.46
+PROD00309,Beauty Item 309,Beauty & Health,29.65,122,Y,17.48
+PROD00310,Books Item 310,Books & Media,23.98,231,Y,10.88
+PROD00311,Home Item 311,Home & Kitchen,127.03,115,Y,84.51
+PROD00312,Sports Item 312,Sports & Outdoors,153.96,95,Y,93.14
+PROD00313,Electronics Item 313,Electronics,315.67,271,Y,200.82
+PROD00314,Beauty Item 314,Beauty & Health,54.39,400,Y,31.19
+PROD00315,Home Item 315,Home & Kitchen,104.2,85,Y,63.0
+PROD00316,Electronics Item 316,Electronics,396.26,265,Y,203.82
+PROD00317,Electronics Item 317,Electronics,390.44,336,Y,270.75
+PROD00318,Fashion Item 318,Fashion,100.97,358,Y,55.55
+PROD00319,Sports Item 319,Sports & Outdoors,120.77,70,Y,59.25
+PROD00320,Fashion Item 320,Fashion,75.37,372,N,34.97
+PROD00321,Home Item 321,Home & Kitchen,105.84,32,Y,64.46
+PROD00322,Groceries Item 322,Groceries,15.31,133,Y,10.65
+PROD00323,Groceries Item 323,Groceries,14.03,173,Y,9.46
+PROD00324,Electronics Item 324,Electronics,466.04,429,Y,291.52
+PROD00325,Fashion Item 325,Fashion,65.95,112,Y,46.01
+PROD00326,Sports Item 326,Sports & Outdoors,141.5,395,Y,89.25
+PROD00327,Toys Item 327,Toys & Games,79.37,494,Y,42.45
+PROD00328,Fashion Item 328,Fashion,75.34,480,Y,45.23
+PROD00329,Toys Item 329,Toys & Games,62.92,165,N,29.57
+PROD00330,Electronics Item 330,Electronics,324.95,65,Y,164.24
+PROD00331,Fashion Item 331,Fashion,73.13,126,Y,40.54
+PROD00332,Toys Item 332,Toys & Games,51.36,389,Y,25.7
+PROD00333,Sports Item 333,Sports & Outdoors,201.32,114,Y,138.58
+PROD00334,Books Item 334,Books & Media,17.92,329,Y,12.52
+PROD00335,Electronics Item 335,Electronics,311.22,199,Y,168.91
+PROD00336,Electronics Item 336,Electronics,875.54,388,N,549.23
+PROD00337,Electronics Item 337,Electronics,261.17,310,Y,144.15
+PROD00338,Home Item 338,Home & Kitchen,94.5,301,N,45.82
+PROD00339,Electronics Item 339,Electronics,221.29,395,N,118.22
+PROD00340,Beauty Item 340,Beauty & Health,54.17,478,Y,27.54
+PROD00341,Beauty Item 341,Beauty & Health,52.33,194,Y,27.84
+PROD00342,Sports Item 342,Sports & Outdoors,75.49,273,Y,38.03
+PROD00343,Fashion Item 343,Fashion,14.98,320,Y,7.16
+PROD00344,Electronics Item 344,Electronics,165.02,415,Y,83.23
+PROD00345,Sports Item 345,Sports & Outdoors,93.34,251,Y,63.14
+PROD00346,Electronics Item 346,Electronics,592.69,199,Y,279.34
+PROD00347,Books Item 347,Books & Media,33.56,426,Y,17.83
+PROD00348,Electronics Item 348,Electronics,267.65,477,Y,155.8
+PROD00349,Beauty Item 349,Beauty & Health,42.52,293,Y,22.9
+PROD00350,Books Item 350,Books & Media,20.71,69,Y,12.0
+PROD00351,Beauty Item 351,Beauty & Health,27.62,159,Y,12.73
+PROD00352,Sports Item 352,Sports & Outdoors,107.72,242,Y,65.94
+PROD00353,Sports Item 353,Sports & Outdoors,167.85,357,Y,99.18
+PROD00354,Electronics Item 354,Electronics,482.15,341,Y,299.05
+PROD00355,Sports Item 355,Sports & Outdoors,96.06,413,Y,56.85
+PROD00356,Books Item 356,Books & Media,28.97,34,Y,16.21
+PROD00357,Groceries Item 357,Groceries,17.63,243,Y,9.48
+PROD00358,Fashion Item 358,Fashion,61.4,356,Y,31.11
+PROD00359,Fashion Item 359,Fashion,199.12,493,Y,114.5
+PROD00360,Toys Item 360,Toys & Games,46.53,88,Y,21.24
+PROD00361,Beauty Item 361,Beauty & Health,28.17,441,Y,14.99
+PROD00362,Home Item 362,Home & Kitchen,132.46,23,Y,82.05
+PROD00363,Electronics Item 363,Electronics,313.56,114,Y,149.62
+PROD00364,Electronics Item 364,Electronics,109.31,426,Y,50.91
+PROD00365,Fashion Item 365,Fashion,62.1,397,Y,38.07
+PROD00366,Electronics Item 366,Electronics,335.38,486,Y,184.27
+PROD00367,Electronics Item 367,Electronics,139.47,308,Y,90.72
+PROD00368,Electronics Item 368,Electronics,340.66,315,Y,233.12
+PROD00369,Groceries Item 369,Groceries,9.2,276,Y,6.34
+PROD00370,Electronics Item 370,Electronics,339.03,265,Y,188.64
+PROD00371,Electronics Item 371,Electronics,337.27,266,Y,174.06
+PROD00372,Fashion Item 372,Fashion,69.05,160,Y,41.58
+PROD00373,Home Item 373,Home & Kitchen,116.6,429,Y,70.78
+PROD00374,Groceries Item 374,Groceries,4.0,191,Y,2.42
+PROD00375,Groceries Item 375,Groceries,8.98,313,Y,4.76
+PROD00376,Fashion Item 376,Fashion,61.61,341,Y,28.71
+PROD00377,Fashion Item 377,Fashion,35.47,278,Y,17.82
+PROD00378,Fashion Item 378,Fashion,239.24,313,Y,116.89
+PROD00379,Electronics Item 379,Electronics,236.75,43,Y,113.87
+PROD00380,Home Item 380,Home & Kitchen,57.22,171,Y,39.0
+PROD00381,Electronics Item 381,Electronics,305.96,235,Y,138.74
+PROD00382,Electronics Item 382,Electronics,174.81,209,Y,104.97
+PROD00383,Beauty Item 383,Beauty & Health,29.36,455,Y,20.17
+PROD00384,Electronics Item 384,Electronics,206.41,450,Y,111.46
+PROD00385,Electronics Item 385,Electronics,327.57,361,Y,190.57
+PROD00386,Beauty Item 386,Beauty & Health,55.26,189,Y,34.48
+PROD00387,Fashion Item 387,Fashion,71.24,44,Y,37.71
+PROD00388,Electronics Item 388,Electronics,442.4,382,Y,251.91
+PROD00389,Electronics Item 389,Electronics,294.36,444,Y,192.59
+PROD00390,Home Item 390,Home & Kitchen,87.43,255,Y,55.64
+PROD00391,Home Item 391,Home & Kitchen,74.82,416,Y,48.79
+PROD00392,Books Item 392,Books & Media,45.07,466,Y,31.41
+PROD00393,Groceries Item 393,Groceries,6.93,282,Y,3.76
+PROD00394,Fashion Item 394,Fashion,78.98,120,Y,50.29
+PROD00395,Fashion Item 395,Fashion,80.78,30,Y,48.52
+PROD00396,Toys Item 396,Toys & Games,67.46,383,Y,41.6
+PROD00397,Sports Item 397,Sports & Outdoors,98.02,289,Y,62.24
+PROD00398,Home Item 398,Home & Kitchen,65.07,93,Y,41.48
+PROD00399,Electronics Item 399,Electronics,311.81,46,Y,209.36
+PROD00400,Fashion Item 400,Fashion,76.18,485,Y,40.93
+PROD00401,Beauty Item 401,Beauty & Health,38.56,173,Y,23.65
+PROD00402,Electronics Item 402,Electronics,300.12,177,,156.08
+PROD00403,Home Item 403,Home & Kitchen,81.98,321,Y,49.08
+PROD00404,Home Item 404,Home & Kitchen,98.89,194,Y,63.07
+PROD00405,Home Item 405,Home & Kitchen,97.25,458,Y,62.99
+PROD00406,Beauty Item 406,Beauty & Health,64.71,346,Y,35.92
+PROD00407,Sports Item 407,Sports & Outdoors,139.32,191,,80.41
+PROD00408,Beauty Item 408,Beauty & Health,31.16,147,Y,16.62
+PROD00409,Home Item 409,Home & Kitchen,67.9,432,Y,33.42
+PROD00410,Electronics Item 410,Electronics,387.61,304,Y,199.67
+PROD00411,Books Item 411,Books & Media,28.64,460,Y,19.42
+PROD00412,Beauty Item 412,Beauty & Health,69.67,185,Y,36.73
+PROD00413,Electronics Item 413,Electronics,494.4,30,Y,342.96
+PROD00414,Home Item 414,Home & Kitchen,74.69,451,Y,38.12
+PROD00415,Books Item 415,Books & Media,30.9,134,Y,19.49
+PROD00416,Toys Item 416,Toys & Games,38.9,425,Y,23.09
+PROD00417,Books Item 417,Books & Media,34.22,360,Y,21.36
+PROD00418,Sports Item 418,Sports & Outdoors,174.36,131,Y,106.53
+PROD00419,Fashion Item 419,Fashion,68.94,383,Y,43.2
+PROD00420,Fashion Item 420,Fashion,58.97,59,N,39.89
+PROD00421,Home Item 421,Home & Kitchen,106.61,208,Y,62.99
+PROD00422,Sports Item 422,Sports & Outdoors,149.73,191,Y,69.92
+PROD00423,Sports Item 423,Sports & Outdoors,149.95,335,Y,77.63
+PROD00424,Electronics Item 424,Electronics,292.41,276,Y,183.36
+PROD00425,Books Item 425,Books & Media,23.52,313,Y,13.49
+PROD00426,Fashion Item 426,Fashion,70.53,248,Y,41.41
+PROD00427,Electronics Item 427,Electronics,297.71,375,N,178.37
+PROD00428,Fashion Item 428,Fashion,88.49,96,Y,48.29
+PROD00429,Books Item 429,Books & Media,25.81,364,Y,16.61
+PROD00430,Groceries Item 430,Groceries,15.88,44,Y,10.02
+PROD00431,Beauty Item 431,Beauty & Health,50.27,61,Y,31.6
+PROD00432,Groceries Item 432,Groceries,7.12,367,N,4.48
+PROD00433,Books Item 433,Books & Media,24.13,95,Y,16.23
+PROD00434,Books Item 434,Books & Media,43.99,389,Y,26.34
+PROD00435,Books Item 435,Books & Media,35.55,83,Y,24.59
+PROD00436,Fashion Item 436,Fashion,59.85,90,Y,28.72
+PROD00437,Toys Item 437,Toys & Games,66.73,467,Y,40.57
+PROD00438,Beauty Item 438,Beauty & Health,60.43,105,Y,38.02
+PROD00439,Toys Item 439,Toys & Games,52.87,458,Y,30.1
+PROD00440,Electronics Item 440,Electronics,395.81,187,Y,206.63
+PROD00441,Toys Item 441,Toys & Games,66.04,402,Y,38.8
+PROD00442,Groceries Item 442,Groceries,8.65,470,Y,4.68
+PROD00443,Home Item 443,Home & Kitchen,91.59,76,Y,62.03
+PROD00444,Groceries Item 444,Groceries,25.05,178,N,13.51
+PROD00445,Fashion Item 445,Fashion,100.32,295,Y,49.55
+PROD00446,Home Item 446,Home & Kitchen,118.83,435,Y,70.6
+PROD00447,Electronics Item 447,Electronics,276.26,109,Y,151.67
+PROD00448,Toys Item 448,Toys & Games,24.09,109,Y,11.42
+PROD00449,Beauty Item 449,Beauty & Health,37.3,196,Y,22.05
+PROD00450,Home Item 450,Home & Kitchen,65.5,118,Y,38.28
+PROD00451,Sports Item 451,Sports & Outdoors,172.9,148,Y,85.29
+PROD00452,Fashion Item 452,Fashion,35.1,82,Y,21.04
+PROD00453,Fashion Item 453,Fashion,46.38,417,Y,27.45
+PROD00454,Books Item 454,Books & Media,30.29,402,Y,19.49
+PROD00455,Sports Item 455,Sports & Outdoors,122.18,89,Y,66.03
+PROD00456,Toys Item 456,Toys & Games,79.21,277,Y,40.57
+PROD00457,Sports Item 457,Sports & Outdoors,140.09,330,Y,96.35
+PROD00458,Groceries Item 458,Groceries,14.6,321,Y,8.62
+PROD00459,Home Item 459,Home & Kitchen,128.15,492,Y,58.54
+PROD00460,Home Item 460,Home & Kitchen,87.16,327,Y,57.11
+PROD00461,Electronics Item 461,Electronics,465.44,349,Y,232.34
+PROD00462,Beauty Item 462,Beauty & Health,35.79,35,Y,23.14
+PROD00463,Sports Item 463,Sports & Outdoors,41.78,58,Y,26.17
+PROD00464,Toys Item 464,Toys & Games,55.55,317,Y,38.45
+PROD00465,Fashion Item 465,Fashion,30.06,455,Y,20.78
+PROD00466,Electronics Item 466,Electronics,405.82,211,Y,210.46
+PROD00467,Sports Item 467,Sports & Outdoors,126.88,328,N,81.41
+PROD00468,Groceries Item 468,Groceries,25.29,120,Y,13.38
+PROD00469,Home Item 469,Home & Kitchen,90.71,239,Y,55.09
+PROD00470,Home Item 470,Home & Kitchen,61.84,380,Y,37.07
+PROD00471,Home Item 471,Home & Kitchen,108.31,336,Y,50.22
+PROD00472,Fashion Item 472,Fashion,56.8,74,Y,25.63
+PROD00473,Home Item 473,Home & Kitchen,116.21,441,Y,53.97
+PROD00474,Fashion Item 474,Fashion,51.52,465,Y,24.83
+PROD00475,Sports Item 475,Sports & Outdoors,164.71,249,Y,84.73
+PROD00476,Fashion Item 476,Fashion,67.61,183,Y,45.75
+PROD00477,Fashion Item 477,Fashion,63.87,275,N,37.02
+PROD00478,Electronics Item 478,Electronics,439.91,404,Y,285.6
+PROD00479,Groceries Item 479,Groceries,21.16,237,Y,13.96
+PROD00480,Fashion Item 480,Fashion,53.74,34,Y,34.06
+PROD00481,Fashion Item 481,Fashion,82.89,54,Y,45.41
+PROD00482,Electronics Item 482,Electronics,384.7,409,Y,256.2
+PROD00483,Sports Item 483,Sports & Outdoors,119.75,397,N,76.1
+PROD00484,Books Item 484,Books & Media,35.23,390,Y,22.4
+PROD00485,Electronics Item 485,Electronics,446.24,80,Y,301.39
+PROD00486,Electronics Item 486,Electronics,321.74,101,Y,192.94
+PROD00487,Electronics Item 487,Electronics,322.03,209,Y,187.47
+PROD00488,Sports Item 488,Sports & Outdoors,119.1,130,Y,80.1
+PROD00489,Groceries Item 489,Groceries,11.02,205,N,6.21
+PROD00490,Fashion Item 490,Fashion,65.19,288,Y,42.56
+PROD00491,Fashion Item 491,Fashion,63.2,154,Y,29.29
+PROD00492,Toys Item 492,Toys & Games,52.65,79,Y,23.71
+PROD00493,Toys Item 493,Toys & Games,52.43,213,Y,30.52
+PROD00494,Home Item 494,Home & Kitchen,69.08,366,Y,32.36
+PROD00495,Electronics Item 495,Electronics,1113.08,316,Y,772.63
+PROD00496,Fashion Item 496,Fashion,87.08,174,Y,39.31
+PROD00497,Toys Item 497,Toys & Games,73.83,169,Y,46.48
+PROD00498,Sports Item 498,Sports & Outdoors,105.14,300,Y,53.71
+PROD00499,Sports Item 499,Sports & Outdoors,127.23,102,Y,88.03
+PROD00500,Books Item 500,Books & Media,33.75,420,Y,18.41
+PROD00501,Home Item 501,Home & Kitchen,80.71,437,Y,36.87
+PROD00502,Fashion Item 502,Fashion,81.68,32,Y,37.31
+PROD00503,Electronics Item 503,Electronics,321.05,485,Y,188.89
+PROD00504,Books Item 504,Books & Media,20.13,31,Y,14.02
+PROD00505,Sports Item 505,Sports & Outdoors,134.31,240,Y,93.34
+PROD00506,Home Item 506,Home & Kitchen,78.79,340,Y,42.1
+PROD00507,Electronics Item 507,Electronics,222.51,176,Y,126.98
+PROD00508,Toys Item 508,Toys & Games,71.97,117,Y,34.19
+PROD00509,Toys Item 509,Toys & Games,51.96,42,Y,30.17
+PROD00510,Sports Item 510,Sports & Outdoors,59.15,369,Y,35.49
+PROD00511,Home Item 511,Home & Kitchen,172.55,37,Y,88.48
+PROD00512,Groceries Item 512,Groceries,14.29,252,Y,8.62
+PROD00513,Toys Item 513,Toys & Games,79.68,208,Y,53.78
+PROD00514,Sports Item 514,Sports & Outdoors,55.33,484,Y,24.91
+PROD00515,Sports Item 515,Sports & Outdoors,197.16,466,Y,100.01
+PROD00516,Groceries Item 516,Groceries,8.07,412,Y,4.06
+PROD00517,Groceries Item 517,Groceries,7.32,370,Y,3.52
+PROD00518,Sports Item 518,Sports & Outdoors,91.32,280,Y,44.89
+PROD00519,Fashion Item 519,Fashion,49.56,187,Y,30.06
+PROD00520,Fashion Item 520,Fashion,91.75,99,Y,43.64
+PROD00521,Books Item 521,Books & Media,23.53,484,Y,14.93
+PROD00522,Sports Item 522,Sports & Outdoors,63.85,204,Y,42.89
+PROD00523,Electronics Item 523,Electronics,329.52,225,Y,224.62
+PROD00524,Electronics Item 524,Electronics,272.37,87,Y,167.52
+PROD00525,Groceries Item 525,Groceries,10.69,152,Y,5.34
+PROD00526,Books Item 526,Books & Media,19.36,324,Y,9.12
+PROD00527,Groceries Item 527,Groceries,27.59,224,Y,14.02
+PROD00528,Fashion Item 528,Fashion,58.77,301,Y,40.58
+PROD00529,Toys Item 529,Toys & Games,33.3,121,Y,23.0
+PROD00530,Books Item 530,Books & Media,37.77,59,Y,20.6
+PROD00531,Home Item 531,Home & Kitchen,102.41,445,Y,54.43
+PROD00532,Electronics Item 532,Electronics,469.68,227,Y,271.24
+PROD00533,Groceries Item 533,Groceries,14.63,193,Y,7.65
+PROD00534,Electronics Item 534,Electronics,241.8,157,Y,168.03
+PROD00535,Sports Item 535,Sports & Outdoors,78.85,335,Y,39.84
+PROD00536,Sports Item 536,Sports & Outdoors,123.08,290,Y,66.74
+PROD00537,Sports Item 537,Sports & Outdoors,128.39,206,N,71.56
+PROD00538,Home Item 538,Home & Kitchen,91.96,466,N,44.26
+PROD00539,Toys Item 539,Toys & Games,70.23,452,,38.32
+PROD00540,Home Item 540,Home & Kitchen,340.27,115,Y,226.0
+PROD00541,Books Item 541,Books & Media,13.73,328,Y,6.66
+PROD00542,Home Item 542,Home & Kitchen,49.11,484,Y,29.27
+PROD00543,Sports Item 543,Sports & Outdoors,79.13,254,Y,43.65
+PROD00544,Toys Item 544,Toys & Games,55.45,34,Y,27.32
+PROD00545,Home Item 545,Home & Kitchen,73.9,83,Y,33.48
+PROD00546,Home Item 546,Home & Kitchen,74.89,340,Y,38.82
+PROD00547,Toys Item 547,Toys & Games,72.83,452,Y,33.9
+PROD00548,Electronics Item 548,Electronics,300.03,81,Y,163.27
+PROD00549,Home Item 549,Home & Kitchen,95.22,282,Y,62.14
+PROD00550,Fashion Item 550,Fashion,50.3,258,Y,31.69

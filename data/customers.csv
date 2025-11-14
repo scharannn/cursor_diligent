@@ -1,0 +1,601 @@
+customer_id,first_name,last_name,email,phone_number,city,state,segment,signup_date,loyalty_score,order_propensity
+CUST00001,Leo,Simmons,leo.simmons001@example.com,555-945-3830,Los Angeles,CA,Standard,2024-08-31 08:52:01,72.9,2.6428078565754873
+CUST00002,Aria,Johnson,aria.johnson002@example.com,555-226-7964,Portland,OR,Standard,2024-12-31 06:18:03,70.7,1.6921000472288443
+CUST00003,Beau,Williams,beau.williams003@example.com,,Atlanta,GA,Prime,2025-01-24 14:12:15,58.8,1.0034517736789577
+CUST00004,Harper,Patel,harper.patel004@example.com,555-786-8597,Denver,CO,Standard,2025-08-17 07:38:01,67.7,1.2057190357058825
+CUST00005,Luca,Nguyen,luca.nguyen005@example.com,555-582-9058,Denver,CO,Standard,2025-06-29 12:45:20,58.7,2.5543586184569476
+CUST00006,Kai,Turner,kai.turner006@example.com,,Austin,TX,Prime,2024-08-04 19:17:56,51.9,23.401446947430045
+CUST00007,Finn,Kim,finn.kim007@example.com,555-297-7901,Los Angeles,CA,Standard,2025-08-29 19:18:41,62.7,1.264785216553106
+CUST00008,Kai,Owens,kai.owens008@example.com,555-770-8256,Minneapolis,MN,Prime,2024-12-28 18:32:16,51.4,1.4168828382014238
+CUST00009,Quinn,Foster,quinn.foster009@example.com,555-810-3775,Houston,TX,,2024-05-29 22:13:29,72.8,1.6781010712314786
+CUST00010,Maya,Williams,maya.williams010@example.com,555-254-9362,Los Angeles,CA,Prime,2024-09-04 08:22:15,50.7,1.416758705037587
+CUST00011,Luca,Mitchell,luca.mitchell011@example.com,555-593-1848,Miami,FL,Standard,2025-05-18 23:40:09,78.7,2.5191045861486163
+CUST00012,Mila,Patel,mila.patel012@example.com,555-940-9947,San Francisco,CA,Standard,2025-07-09 02:42:41,50.3,3.4211565985934485
+CUST00013,Aria,Johnson,aria.johnson013@example.com,555-555-7930,Portland,OR,Standard,2024-09-26 01:34:20,59.5,1.124241393579715
+CUST00014,Zoe,Simmons,zoe.simmons014@example.com,555-229-1839,Portland,OR,Standard,2024-05-10 16:58:36,58.6,1.5532188534799816
+CUST00015,Hazel,Bennett,hazel.bennett015@example.com,555-420-6905,Minneapolis,MN,Standard,2024-06-01 14:46:39,87.9,1.0637189111249523
+CUST00016,Leo,Campbell,leo.campbell016@example.com,555-306-1307,Portland,OR,Prime,2024-04-06 03:26:00,73.0,1.1023936845934454
+CUST00017,Elliott,Kim,elliott.kim017@example.com,555-734-7930,Miami,FL,Prime,2025-04-21 11:50:29,64.8,1.4219708016066723
+CUST00018,Nova,Owens,nova.owens018@example.com,555-790-8192,Los Angeles,CA,Standard,2024-12-17 09:56:06,75.5,1.2267312126387573
+CUST00019,Logan,Robinson,logan.robinson019@example.com,555-841-6421,Austin,TX,Prime,2024-11-14 07:20:27,36.4,1.051904267590776
+CUST00020,Harper,Iverson,harper.iverson020@example.com,555-615-8710,Denver,CO,Prime,2025-04-04 08:04:04,67.4,1.5161071260621604
+CUST00021,Jude,Mitchell,jude.mitchell021@example.com,,Miami,FL,Prime,2025-07-13 12:25:29,98.0,2.106564153944254
+CUST00022,Mila,Lopez,mila.lopez022@example.com,555-800-3483,Seattle,WA,Prime,2025-06-22 08:10:28,70.0,2.068632713442598
+CUST00023,Mason,Williams,mason.williams023@example.com,555-982-4727,Chicago,IL,Prime,2024-04-27 15:15:04,69.0,1.2340006852269692
+CUST00024,Jude,Nguyen,jude.nguyen024@example.com,555-880-1382,Charlotte,NC,Standard,2025-02-10 18:29:12,76.2,1.5361089369785146
+CUST00025,Leo,Iverson,leo.iverson025@example.com,555-726-5033,Portland,OR,Prime,2025-08-16 22:14:03,81.4,1.1313077061224255
+CUST00026,Elliott,Williams,elliott.williams026@example.com,555-569-3386,Atlanta,GA,Business,2025-06-08 11:45:35,38.0,1.156844647422143
+CUST00027,Finn,Campbell,finn.campbell027@example.com,555-975-4534,Denver,CO,Standard,2024-08-28 11:52:21,42.8,1.2410187444218954
+CUST00028,Zoe,Williams,zoe.williams028@example.com,555-879-4825,Austin,TX,Standard,2024-10-07 22:36:05,71.2,4.864306047617696
+CUST00029,Kai,Diaz,kai.diaz029@example.com,555-238-8913,Boston,MA,Standard,2025-08-21 20:02:47,57.3,1.3472092677549357
+CUST00030,Zoe,Foster,zoe.foster030@example.com,555-347-3432,Denver,CO,Business,2024-02-21 00:03:30,87.7,1.6325281458746337
+CUST00031,Beau,Robinson,beau.robinson031@example.com,555-888-9042,Denver,CO,Standard,2024-12-31 17:50:17,63.3,1.5309281246441953
+CUST00032,Finn,Owens,finn.owens032@example.com,555-932-4833,Houston,TX,Prime,2024-04-14 04:29:56,39.0,2.149329107437016
+CUST00033,Jude,Williams,jude.williams033@example.com,555-804-3949,Los Angeles,CA,Prime,2025-08-24 15:24:11,49.0,5.061325815745997
+CUST00034,Zoe,Owens,zoe.owens034@example.com,555-791-5522,Boston,MA,Business,2024-02-24 17:50:59,26.8,1.2657638590435583
+CUST00035,Mason,Mitchell,mason.mitchell035@example.com,555-241-4759,Charlotte,NC,Standard,2024-02-14 22:43:36,64.5,2.076204946313493
+CUST00036,Hazel,Garcia,hazel.garcia036@example.com,555-573-3316,New York,NY,Prime,2024-08-28 04:40:47,65.2,1.2519433703052099
+CUST00037,Elliott,Anderson,elliott.anderson037@example.com,555-499-5523,Austin,TX,Prime,2024-06-06 21:44:43,61.6,3.1527476326199944
+CUST00038,Nova,Campbell,nova.campbell038@example.com,555-239-2366,Austin,TX,Standard,2024-12-12 14:51:18,84.2,1.086593046377865
+CUST00039,Aria,Foster,aria.foster039@example.com,555-812-4167,Phoenix,AZ,Prime,2024-08-09 10:11:35,86.0,1.0841185027157927
+CUST00040,Sage,Anderson,sage.anderson040@example.com,555-686-6091,Atlanta,GA,Standard,2024-09-14 16:29:05,65.4,1.5164397612527938
+CUST00041,Hazel,Kim,hazel.kim041@example.com,,Chicago,IL,Standard,2025-01-25 23:38:46,36.0,1.0486198006971539
+CUST00042,Sage,Patel,sage.patel042@example.com,555-586-8414,Portland,OR,,2025-01-23 05:21:12,77.3,1.1966858169436354
+CUST00043,Maya,Williams,maya.williams043@example.com,555-971-3310,Minneapolis,MN,Standard,2025-09-19 10:06:17,76.3,1.543246379951078
+CUST00044,Mila,Johnson,mila.johnson044@example.com,555-734-9726,Seattle,WA,Standard,2024-12-03 02:37:18,72.6,1.1836041492930074
+CUST00045,Aria,Simmons,aria.simmons045@example.com,555-206-8061,Los Angeles,CA,Standard,2025-01-25 13:03:18,82.7,4.345915484562054
+CUST00046,Finn,Williams,finn.williams046@example.com,555-596-9707,San Francisco,CA,Standard,2025-04-08 04:55:50,50.5,1.5446558734749603
+CUST00047,Mila,Simmons,mila.simmons047@example.com,555-662-8542,Denver,CO,Standard,2024-05-21 08:01:50,98.1,1.432437889945445
+CUST00048,Kai,Johnson,kai.johnson048@example.com,555-332-2278,Charlotte,NC,Standard,2025-04-01 04:31:54,53.6,1.5123269797594634
+CUST00049,Quinn,Garcia,quinn.garcia049@example.com,555-940-5737,Minneapolis,MN,Standard,2025-08-03 18:16:27,79.2,2.0231833759022337
+CUST00050,Luca,Williams,luca.williams050@example.com,555-646-2529,Portland,OR,Prime,2024-08-21 05:49:54,42.7,1.2221427724256915
+CUST00051,Mila,Edwards,mila.edwards051@example.com,555-381-8363,Portland,OR,Prime,2024-05-23 23:01:21,54.0,2.189581989230445
+CUST00052,Hazel,Iverson,hazel.iverson052@example.com,,Chicago,IL,Standard,2024-09-08 05:32:41,90.7,4.12275553356279
+CUST00053,Elliott,Bennett,elliott.bennett053@example.com,555-452-3370,Seattle,WA,Business,2024-07-24 17:59:45,64.1,3.107828023620988
+CUST00054,Luca,Patel,luca.patel054@example.com,555-332-9365,Miami,FL,Standard,2025-02-07 21:49:37,80.6,1.4942949642800136
+CUST00055,Isla,Mitchell,isla.mitchell055@example.com,555-951-2036,Miami,FL,Prime,2025-08-04 22:15:13,71.6,1.144875047679657
+CUST00056,Kai,Bennett,kai.bennett056@example.com,555-482-6074,New York,NY,Standard,2025-02-15 02:53:17,66.4,1.1998000836810339
+CUST00057,Aria,Edwards,aria.edwards057@example.com,555-506-7488,Boston,MA,Prime,2024-04-20 04:50:37,88.5,2.4436672867060207
+CUST00058,Leo,Lopez,leo.lopez058@example.com,555-407-1529,Chicago,IL,Business,2024-08-19 02:14:16,64.5,1.6712605507327982
+CUST00059,Logan,Kim,logan.kim059@example.com,,Portland,OR,Prime,2025-04-15 11:20:13,41.3,1.2453290940665862
+CUST00060,Nova,Robinson,nova.robinson060@example.com,,Minneapolis,MN,Standard,2024-08-29 01:45:18,56.0,1.017866444121459
+CUST00061,Mason,Foster,mason.foster061@example.com,555-209-1607,Charlotte,NC,Standard,2025-02-08 16:53:29,76.3,2.9866843936110885
+CUST00062,Beau,Turner,beau.turner062@example.com,555-606-5609,Portland,OR,Standard,2025-04-18 11:52:27,73.9,1.096527993984641
+CUST00063,Avery,Iverson,avery.iverson063@example.com,555-435-3326,Seattle,WA,Prime,2024-08-28 08:07:02,44.5,1.3938736104315446
+CUST00064,Elliott,Robinson,elliott.robinson064@example.com,555-255-6965,San Francisco,CA,Prime,2025-03-19 16:41:32,57.1,1.1906948673541797
+CUST00065,Isla,Edwards,isla.edwards065@example.com,555-502-2067,Denver,CO,Business,2024-10-11 09:30:54,59.3,1.2626237068200923
+CUST00066,Hazel,Anderson,hazel.anderson066@example.com,,Phoenix,AZ,,2024-04-26 07:08:20,62.5,1.0459206770374934
+CUST00067,Kai,Bennett,kai.bennett067@example.com,555-408-9051,Charlotte,NC,Standard,2024-09-24 19:46:57,47.4,1.2033000808574494
+CUST00068,Maya,Harris,maya.harris068@example.com,555-406-2673,Seattle,WA,Standard,2024-11-07 19:49:05,58.6,4.022421929330277
+CUST00069,Sage,Williams,sage.williams069@example.com,555-408-3909,Los Angeles,CA,Standard,2024-02-01 12:36:27,57.1,1.3990148245854193
+CUST00070,Harper,Anderson,harper.anderson070@example.com,555-296-6288,Miami,FL,Standard,2025-08-23 10:32:25,79.6,1.3833930392699931
+CUST00071,Quinn,Harris,quinn.harris071@example.com,555-466-7461,Portland,OR,Standard,2025-01-02 07:43:13,80.1,1.636786358237575
+CUST00072,Leo,Campbell,leo.campbell072@example.com,555-592-4983,Chicago,IL,Prime,2024-02-23 04:47:01,65.8,1.274110799164487
+CUST00073,Leo,Turner,leo.turner073@example.com,555-576-2406,Denver,CO,Standard,2025-08-07 15:31:27,62.1,1.245911564675985
+CUST00074,Logan,Nguyen,logan.nguyen074@example.com,555-769-1937,Los Angeles,CA,Standard,2025-07-30 10:47:39,70.1,1.0109651544874794
+CUST00075,Leo,Patel,leo.patel075@example.com,555-776-9996,Minneapolis,MN,Standard,2024-02-07 16:46:39,55.8,2.3871249800627083
+CUST00076,Beau,Owens,beau.owens076@example.com,555-810-5097,Miami,FL,,2024-05-14 06:30:00,50.8,1.9603615656617928
+CUST00077,Isla,Nguyen,isla.nguyen077@example.com,555-451-8851,Phoenix,AZ,Prime,2024-09-19 11:08:50,53.9,1.3256361516142032
+CUST00078,Logan,Patel,logan.patel078@example.com,555-405-5340,Houston,TX,Standard,2024-12-20 03:09:54,58.5,1.726309978559076
+CUST00079,Kai,Anderson,kai.anderson079@example.com,555-815-9300,Boston,MA,Standard,2025-05-08 18:18:20,50.5,1.3263024608397782
+CUST00080,Sage,Simmons,sage.simmons080@example.com,555-935-1789,Minneapolis,MN,Standard,2024-10-28 03:37:24,70.4,1.0705563565613445
+CUST00081,Beau,Owens,beau.owens081@example.com,555-917-2026,San Francisco,CA,Standard,2025-02-24 21:17:58,78.9,1.090799554372281
+CUST00082,Harper,Owens,harper.owens082@example.com,555-666-9365,Denver,CO,Standard,2024-02-06 11:20:36,44.2,6.392948771123024
+CUST00083,Quinn,Harris,quinn.harris083@example.com,555-723-9526,Chicago,IL,Standard,2025-03-26 19:21:26,68.4,2.0227738025730457
+CUST00084,Quinn,Robinson,quinn.robinson084@example.com,555-475-3832,Austin,TX,Business,2025-09-06 22:31:38,64.7,1.2818626858153306
+CUST00085,Mason,Harris,mason.harris085@example.com,555-460-4196,Atlanta,GA,Standard,2025-01-01 05:55:38,73.1,2.197556883751139
+CUST00086,Luca,Anderson,luca.anderson086@example.com,555-745-5071,Minneapolis,MN,Prime,2024-11-16 16:43:59,67.8,1.4960104757529518
+CUST00087,Jude,Turner,jude.turner087@example.com,555-789-4745,Los Angeles,CA,Standard,2024-08-07 20:36:24,46.2,2.3566596949337506
+CUST00088,Isla,Edwards,isla.edwards088@example.com,555-445-2710,Phoenix,AZ,Business,2025-10-01 18:39:29,49.1,1.840002403182926
+CUST00089,Jude,Campbell,jude.campbell089@example.com,555-640-9084,Portland,OR,Business,2024-02-21 05:12:14,68.4,2.1887896765637818
+CUST00090,Aria,Mitchell,aria.mitchell090@example.com,555-886-3279,Austin,TX,Prime,2024-08-01 05:30:16,83.4,1.0031948150058727
+CUST00091,Quinn,Edwards,quinn.edwards091@example.com,555-581-7346,Denver,CO,Standard,2024-04-28 15:13:36,34.8,10.935949155043021
+CUST00092,Aria,Simmons,aria.simmons092@example.com,555-689-1604,Austin,TX,Standard,2025-08-06 13:12:18,73.2,1.0267691915038184
+CUST00093,Sage,Iverson,sage.iverson093@example.com,555-672-1348,Austin,TX,Prime,2024-12-04 09:14:02,85.8,1.3194573063889052
+CUST00094,Sage,Anderson,sage.anderson094@example.com,555-293-6882,Seattle,WA,Prime,2025-09-11 09:45:59,65.7,1.076218033864422
+CUST00095,Logan,Williams,logan.williams095@example.com,555-281-4050,Charlotte,NC,Standard,2025-03-31 00:51:49,76.3,1.1276361499410548
+CUST00096,Nova,Kim,nova.kim096@example.com,555-670-6898,Phoenix,AZ,Standard,2025-01-20 19:34:54,57.5,1.3392955380936813
+CUST00097,Beau,Foster,beau.foster097@example.com,555-556-1846,Houston,TX,Standard,2024-12-26 15:57:30,66.2,1.2772768634264788
+CUST00098,Isla,Nguyen,isla.nguyen098@example.com,555-838-9547,Minneapolis,MN,,2024-06-08 12:15:59,43.7,4.980490453291827
+CUST00099,Logan,Kim,logan.kim099@example.com,555-910-7735,Atlanta,GA,,2025-01-24 03:34:15,32.8,1.3103214898707711
+CUST00100,Logan,Anderson,logan.anderson100@example.com,555-521-8885,Chicago,IL,Standard,2025-04-12 20:57:16,82.1,5.318326460059765
+CUST00101,Kai,Patel,kai.patel101@example.com,555-590-2228,Austin,TX,Standard,2025-10-08 20:30:44,53.2,1.624237909619417
+CUST00102,Leo,Iverson,leo.iverson102@example.com,555-879-3881,Chicago,IL,Standard,2025-01-15 19:07:39,61.2,1.31898728077749
+CUST00103,Mason,Nguyen,mason.nguyen103@example.com,555-950-4314,Austin,TX,Standard,2025-09-21 21:59:48,47.2,1.6617019039326215
+CUST00104,Mason,Simmons,mason.simmons104@example.com,555-894-5834,New York,NY,Standard,2025-09-25 13:18:25,46.9,1.6173823951925388
+CUST00105,Harper,Mitchell,harper.mitchell105@example.com,555-573-3671,Portland,OR,Prime,2024-12-29 21:52:21,65.4,1.1802253011692827
+CUST00106,Isla,Nguyen,isla.nguyen106@example.com,555-867-1545,Portland,OR,Standard,2024-11-06 16:40:34,57.1,1.1756454670400842
+CUST00107,Avery,Foster,avery.foster107@example.com,555-574-4319,Portland,OR,Standard,2024-05-01 04:29:56,73.7,3.5751615062505504
+CUST00108,Isla,Edwards,isla.edwards108@example.com,555-634-3290,Atlanta,GA,Standard,2024-07-20 13:55:31,74.8,1.0452266763510598
+CUST00109,Mila,Iverson,mila.iverson109@example.com,555-731-4472,Miami,FL,Standard,2025-08-14 17:46:36,72.8,1.4945144597068276
+CUST00110,Mila,Simmons,mila.simmons110@example.com,555-350-2772,Minneapolis,MN,Standard,2024-04-28 08:46:10,71.6,5.452627844437259
+CUST00111,Hazel,Kim,hazel.kim111@example.com,555-756-3356,Phoenix,AZ,Standard,2024-10-10 17:16:56,91.7,1.2362267146949069
+CUST00112,Kai,Garcia,kai.garcia112@example.com,555-445-6641,Portland,OR,Standard,2025-04-21 10:14:39,52.0,2.545267547902575
+CUST00113,Beau,Patel,beau.patel113@example.com,555-463-4492,Boston,MA,Prime,2025-10-14 10:56:42,67.2,1.2293341878049477
+CUST00114,Aria,Simmons,aria.simmons114@example.com,555-395-4108,Denver,CO,Standard,2025-03-21 00:29:17,85.0,5.675987192764518
+CUST00115,Sage,Turner,sage.turner115@example.com,555-753-5804,Miami,FL,Standard,2024-02-18 02:40:48,87.0,1.0869931766275154
+CUST00116,Aria,Foster,aria.foster116@example.com,555-997-7945,Boston,MA,Standard,2024-07-06 22:37:57,46.7,1.3422071605298458
+CUST00117,Kai,Owens,kai.owens117@example.com,555-213-4409,New York,NY,Prime,2025-05-18 03:28:11,63.3,1.4912877402106037
+CUST00118,Mila,Lopez,mila.lopez118@example.com,555-431-6287,Chicago,IL,Standard,2025-08-04 13:54:19,88.4,2.1383261094865924
+CUST00119,Elliott,Iverson,elliott.iverson119@example.com,555-412-9694,Houston,TX,Prime,2025-09-14 07:24:14,75.6,1.6103342562401461
+CUST00120,Isla,Harris,isla.harris120@example.com,555-439-5697,Los Angeles,CA,Business,2025-07-27 21:32:39,70.9,2.3464592837409928
+CUST00121,Harper,Campbell,harper.campbell121@example.com,555-298-9187,Denver,CO,Prime,2024-03-18 18:50:58,64.7,1.0887637851844532
+CUST00122,Sage,Foster,sage.foster122@example.com,555-928-8142,Minneapolis,MN,Standard,2025-05-11 06:28:51,62.2,2.4263215870630774
+CUST00123,Luca,Kim,luca.kim123@example.com,555-480-1528,Atlanta,GA,Prime,2024-04-10 09:34:04,72.3,3.9195992286794628
+CUST00124,Harper,Simmons,harper.simmons124@example.com,555-768-4861,Miami,FL,Standard,2024-03-19 21:59:11,64.2,2.2185330809675876
+CUST00125,Aria,Simmons,aria.simmons125@example.com,555-991-7284,Austin,TX,Standard,2025-04-17 03:51:14,67.4,1.2386188389137545
+CUST00126,Harper,Diaz,harper.diaz126@example.com,,Boston,MA,Standard,2024-12-01 13:08:53,69.2,1.1348929433543906
+CUST00127,Beau,Nguyen,beau.nguyen127@example.com,555-839-5124,Los Angeles,CA,Standard,2025-03-20 01:09:58,57.8,1.1927063329237444
+CUST00128,Logan,Bennett,logan.bennett128@example.com,555-215-1834,Portland,OR,Standard,2025-07-28 02:22:21,76.0,1.073609174091531
+CUST00129,Mila,Nguyen,mila.nguyen129@example.com,555-554-6057,Boston,MA,Standard,2024-03-14 23:32:14,100.0,1.8365077148764337
+CUST00130,Hazel,Garcia,hazel.garcia130@example.com,555-224-2138,Atlanta,GA,Standard,2025-01-02 02:12:38,41.3,1.557659273373811
+CUST00131,Beau,Iverson,beau.iverson131@example.com,555-762-7762,Boston,MA,Standard,2025-07-17 04:42:26,72.9,1.5586217558650715
+CUST00132,Jude,Owens,jude.owens132@example.com,555-223-5568,Boston,MA,Standard,2024-11-07 08:19:52,56.6,1.712555264797026
+CUST00133,Sage,Iverson,sage.iverson133@example.com,555-264-7510,Los Angeles,CA,Business,2024-12-30 11:13:41,76.7,3.571226962454356
+CUST00134,Aria,Robinson,aria.robinson134@example.com,555-866-8823,Boston,MA,Standard,2024-12-14 03:04:49,68.7,1.0386847298039252
+CUST00135,Elliott,Kim,elliott.kim135@example.com,555-677-6659,Portland,OR,Standard,2025-09-01 16:46:44,79.4,1.3271341787062112
+CUST00136,Hazel,Williams,hazel.williams136@example.com,555-940-6511,Phoenix,AZ,Standard,2024-03-02 21:10:03,85.6,1.1474288797422327
+CUST00137,Beau,Mitchell,beau.mitchell137@example.com,555-556-7790,Atlanta,GA,Standard,2025-08-14 00:52:05,70.9,1.9939195207390703
+CUST00138,Finn,Foster,finn.foster138@example.com,555-672-8581,New York,NY,Standard,2025-07-05 16:03:03,85.0,3.254289686830607
+CUST00139,Beau,Patel,beau.patel139@example.com,,Seattle,WA,Standard,2025-07-03 04:37:08,32.8,1.2071832526712856
+CUST00140,Maya,Iverson,maya.iverson140@example.com,555-235-1327,Denver,CO,Standard,2024-10-20 10:50:12,91.9,1.4169081397162802
+CUST00141,Luca,Kim,luca.kim141@example.com,555-279-6005,San Francisco,CA,,2024-12-25 15:49:31,73.6,1.0270728409831555
+CUST00142,Aria,Campbell,aria.campbell142@example.com,555-766-2946,Houston,TX,Standard,2024-09-22 18:44:06,84.2,1.4227268971161484
+CUST00143,Leo,Campbell,leo.campbell143@example.com,555-324-8742,Phoenix,AZ,Standard,2024-07-09 20:14:03,49.7,1.2281192807263563
+CUST00144,Nova,Lopez,nova.lopez144@example.com,555-799-6834,Denver,CO,Standard,2025-08-12 09:39:53,55.5,1.7139614547395654
+CUST00145,Aria,Diaz,aria.diaz145@example.com,555-590-4781,San Francisco,CA,Standard,2024-12-19 07:38:25,70.2,1.4507738674768973
+CUST00146,Zoe,Williams,zoe.williams146@example.com,555-216-2692,Austin,TX,Standard,2025-05-07 05:14:15,67.7,2.4509739597678615
+CUST00147,Kai,Simmons,kai.simmons147@example.com,555-916-4050,New York,NY,Standard,2024-04-04 10:02:35,72.2,1.359956806677829
+CUST00148,Finn,Owens,finn.owens148@example.com,555-762-7333,Houston,TX,Standard,2025-06-18 02:58:13,84.3,1.4245862822031685
+CUST00149,Finn,Owens,finn.owens149@example.com,555-447-2839,Austin,TX,Standard,2025-03-27 00:03:52,41.5,2.827665538961079
+CUST00150,Mason,Lopez,mason.lopez150@example.com,555-752-1842,New York,NY,Standard,2025-10-29 11:21:07,82.6,1.3790975505413745
+CUST00151,Quinn,Bennett,quinn.bennett151@example.com,555-595-8991,Austin,TX,Standard,2024-04-25 14:40:28,68.1,1.732064797998106
+CUST00152,Harper,Harris,harper.harris152@example.com,555-768-7877,Phoenix,AZ,Business,2025-01-10 02:03:32,64.9,1.1510607133808042
+CUST00153,Logan,Johnson,logan.johnson153@example.com,555-266-2797,Charlotte,NC,Standard,2024-12-22 15:20:54,45.9,2.202706021444945
+CUST00154,Sage,Turner,sage.turner154@example.com,,Phoenix,AZ,Standard,2025-01-09 00:53:48,75.5,1.7754420733824747
+CUST00155,Isla,Edwards,isla.edwards155@example.com,555-355-9747,Denver,CO,Standard,2024-03-05 18:00:07,31.8,1.8154185885812133
+CUST00156,Jude,Johnson,jude.johnson156@example.com,555-331-7372,Atlanta,GA,Business,2024-11-28 07:48:04,77.7,1.8719608289629992
+CUST00157,Beau,Garcia,beau.garcia157@example.com,555-668-6494,Los Angeles,CA,Standard,2024-08-09 09:19:24,45.6,1.68739033450919
+CUST00158,Zoe,Campbell,zoe.campbell158@example.com,555-371-3768,Boston,MA,Standard,2025-02-28 11:43:54,68.8,1.0461035103620964
+CUST00159,Harper,Campbell,harper.campbell159@example.com,555-684-3691,Miami,FL,Business,2024-06-27 07:11:09,66.2,1.2262862100675591
+CUST00160,Beau,Harris,beau.harris160@example.com,555-754-1355,Portland,OR,Standard,2024-11-03 23:57:34,85.5,3.2028264247160267
+CUST00161,Mason,Bennett,mason.bennett161@example.com,555-258-7555,San Francisco,CA,Business,2025-03-02 04:48:13,65.3,2.6470245014055234
+CUST00162,Isla,Bennett,isla.bennett162@example.com,,Atlanta,GA,Standard,2024-03-11 22:12:00,57.6,2.599502609465188
+CUST00163,Sage,Harris,sage.harris163@example.com,555-918-1043,Denver,CO,Standard,2025-06-16 18:09:39,60.4,5.104177658708808
+CUST00164,Sage,Edwards,sage.edwards164@example.com,555-963-7564,Denver,CO,,2025-05-02 08:30:29,87.1,1.5934162393875309
+CUST00165,Zoe,Lopez,zoe.lopez165@example.com,555-989-9538,Denver,CO,Standard,2024-03-07 14:47:53,76.0,1.540088736469138
+CUST00166,Aria,Anderson,aria.anderson166@example.com,,Austin,TX,Business,2024-03-12 08:47:25,62.2,1.4699789776360477
+CUST00167,Leo,Garcia,leo.garcia167@example.com,555-368-5244,Phoenix,AZ,Standard,2025-07-27 07:57:02,64.5,1.038070873373455
+CUST00168,Mila,Johnson,mila.johnson168@example.com,555-391-5373,Chicago,IL,Business,2024-07-30 01:09:40,44.5,1.505181837127065
+CUST00169,Harper,Williams,harper.williams169@example.com,555-897-4924,Seattle,WA,Standard,2025-08-03 00:44:00,73.8,2.0912373556718995
+CUST00170,Zoe,Mitchell,zoe.mitchell170@example.com,555-273-3921,New York,NY,Standard,2024-12-15 00:32:19,41.6,1.2012234250916611
+CUST00171,Hazel,Simmons,hazel.simmons171@example.com,555-828-5694,Los Angeles,CA,Business,2024-09-05 17:02:18,79.3,3.461983195704212
+CUST00172,Quinn,Garcia,quinn.garcia172@example.com,555-647-4879,Los Angeles,CA,Standard,2024-07-23 19:19:17,69.9,1.748726123895673
+CUST00173,Avery,Iverson,avery.iverson173@example.com,555-433-6382,Portland,OR,Business,2025-03-27 02:29:10,100.0,1.9445628665650163
+CUST00174,Beau,Iverson,beau.iverson174@example.com,555-705-9082,Minneapolis,MN,Standard,2024-04-10 02:46:19,51.5,1.6854567099053634
+CUST00175,Luca,Simmons,luca.simmons175@example.com,,Minneapolis,MN,Prime,2024-10-14 06:28:24,66.5,2.5794179520632055
+CUST00176,Quinn,Williams,quinn.williams176@example.com,555-860-1708,Denver,CO,Standard,2024-09-08 00:03:02,95.0,1.4106947215861585
+CUST00177,Jude,Williams,jude.williams177@example.com,555-513-4461,Minneapolis,MN,Standard,2024-05-08 12:40:16,85.9,1.543604792096214
+CUST00178,Harper,Patel,harper.patel178@example.com,555-202-2626,Chicago,IL,Prime,2024-09-12 10:53:07,57.6,1.1647783313009563
+CUST00179,Nova,Kim,nova.kim179@example.com,555-808-4168,Charlotte,NC,,2025-01-02 19:34:00,71.4,1.494402369491785
+CUST00180,Maya,Kim,maya.kim180@example.com,555-318-3586,Miami,FL,,2025-04-07 23:06:30,68.0,1.163065055106088
+CUST00181,Maya,Williams,maya.williams181@example.com,555-419-2570,San Francisco,CA,Standard,2024-03-26 04:24:43,72.2,2.7270249911286144
+CUST00182,Leo,Foster,leo.foster182@example.com,555-280-7875,Chicago,IL,Prime,2025-08-10 11:05:48,57.5,1.605563389481292
+CUST00183,Harper,Garcia,harper.garcia183@example.com,555-858-5466,Miami,FL,Standard,2025-08-14 08:14:56,66.7,1.5939421968218936
+CUST00184,Harper,Simmons,harper.simmons184@example.com,555-691-9272,Minneapolis,MN,Prime,2025-04-17 04:09:48,44.0,2.434054988682752
+CUST00185,Mila,Harris,mila.harris185@example.com,,Miami,FL,Business,2025-09-12 14:54:27,70.0,1.1483093776465552
+CUST00186,Isla,Edwards,isla.edwards186@example.com,555-961-1602,Denver,CO,Standard,2024-10-30 10:58:47,74.8,1.1551070449995506
+CUST00187,Avery,Lopez,avery.lopez187@example.com,555-221-4629,Chicago,IL,Standard,2025-07-09 00:15:32,64.6,5.547720535422836
+CUST00188,Hazel,Garcia,hazel.garcia188@example.com,555-795-1722,Seattle,WA,Prime,2025-05-09 17:22:13,43.8,1.6658695413713474
+CUST00189,Kai,Simmons,kai.simmons189@example.com,555-434-3364,Houston,TX,Standard,2025-01-24 10:55:52,82.8,1.601418601348812
+CUST00190,Avery,Turner,avery.turner190@example.com,555-517-9873,Phoenix,AZ,Standard,2024-05-24 16:53:28,73.5,1.0092451335239292
+CUST00191,Logan,Garcia,logan.garcia191@example.com,555-464-2880,Minneapolis,MN,,2025-01-21 07:19:55,57.1,1.3176679670727258
+CUST00192,Mila,Kim,mila.kim192@example.com,555-297-2782,Atlanta,GA,Standard,2025-08-28 23:05:47,63.8,3.6074262511449984
+CUST00193,Beau,Williams,beau.williams193@example.com,555-306-6162,Atlanta,GA,Standard,2025-10-21 03:56:19,45.5,2.5316583169465434
+CUST00194,Luca,Owens,luca.owens194@example.com,555-535-5481,Seattle,WA,Prime,2024-11-12 07:33:00,52.6,1.3279904993200207
+CUST00195,Jude,Edwards,jude.edwards195@example.com,555-864-6223,San Francisco,CA,Standard,2024-07-07 09:49:13,59.9,1.7971245890070362
+CUST00196,Nova,Lopez,nova.lopez196@example.com,555-323-4390,Los Angeles,CA,Standard,2025-05-22 15:46:43,86.4,1.2955478030838452
+CUST00197,Quinn,Mitchell,quinn.mitchell197@example.com,555-449-8440,Seattle,WA,Standard,2024-03-19 12:44:38,58.4,1.3986063529045847
+CUST00198,Mila,Nguyen,mila.nguyen198@example.com,555-445-2247,Los Angeles,CA,Prime,2024-05-06 13:09:48,77.6,1.2731934318708773
+CUST00199,Finn,Anderson,finn.anderson199@example.com,,Seattle,WA,Prime,2025-01-24 01:55:33,59.9,1.146847995785412
+CUST00200,Jude,Foster,jude.foster200@example.com,555-276-7207,San Francisco,CA,Standard,2025-10-24 17:45:24,71.7,1.550213778417184
+CUST00201,Avery,Simmons,avery.simmons201@example.com,555-368-8813,Seattle,WA,Standard,2024-08-28 02:15:21,65.9,1.4536802485447557
+CUST00202,Finn,Edwards,finn.edwards202@example.com,555-865-4325,Charlotte,NC,Standard,2024-11-09 06:49:05,81.1,5.519184858748159
+CUST00203,Kai,Foster,kai.foster203@example.com,555-643-6109,Miami,FL,Standard,2024-08-23 23:23:14,60.0,1.0667584608737464
+CUST00204,Sage,Garcia,sage.garcia204@example.com,555-722-1622,Minneapolis,MN,Standard,2024-11-07 11:34:30,44.4,1.3941729478576839
+CUST00205,Beau,Diaz,beau.diaz205@example.com,555-459-2532,Denver,CO,Business,2024-02-04 12:39:39,47.3,2.229875741692443
+CUST00206,Aria,Diaz,aria.diaz206@example.com,555-757-1622,Houston,TX,Standard,2025-02-14 00:39:58,60.0,1.4982358326921374
+CUST00207,Kai,Garcia,kai.garcia207@example.com,555-613-7550,Portland,OR,Prime,2025-02-14 23:55:39,49.3,4.364318005385726
+CUST00208,Harper,Simmons,harper.simmons208@example.com,555-957-3592,San Francisco,CA,Standard,2024-08-19 15:28:47,74.2,1.310172950507813
+CUST00209,Zoe,Anderson,zoe.anderson209@example.com,555-206-7512,Houston,TX,Standard,2024-07-17 17:13:15,61.0,1.0961363278155172
+CUST00210,Quinn,Foster,quinn.foster210@example.com,555-201-1597,Portland,OR,Standard,2025-05-31 15:58:21,100.0,3.3051944921082494
+CUST00211,Avery,Bennett,avery.bennett211@example.com,555-991-8762,Houston,TX,,2024-05-30 00:59:55,41.9,1.0400921507980947
+CUST00212,Maya,Lopez,maya.lopez212@example.com,555-765-8518,Minneapolis,MN,Prime,2024-03-01 01:49:14,71.1,1.3634852773123003
+CUST00213,Hazel,Foster,hazel.foster213@example.com,555-260-1800,Portland,OR,Business,2024-02-25 20:03:50,51.1,1.2606832595270525
+CUST00214,Nova,Patel,nova.patel214@example.com,555-440-1213,Denver,CO,Prime,2025-08-16 10:34:26,60.6,1.6679530487393597
+CUST00215,Aria,Lopez,aria.lopez215@example.com,555-909-1506,Portland,OR,Standard,2024-09-19 19:50:56,70.1,2.0581078220129387
+CUST00216,Luca,Patel,luca.patel216@example.com,555-634-8681,Phoenix,AZ,Prime,2024-04-05 01:41:59,33.1,1.427700242363047
+CUST00217,Avery,Mitchell,avery.mitchell217@example.com,555-787-3112,Los Angeles,CA,Standard,2025-08-14 15:51:59,71.6,2.84918809757227
+CUST00218,Harper,Iverson,harper.iverson218@example.com,555-575-5933,Los Angeles,CA,Business,2024-05-04 23:16:52,96.5,1.0266008102457083
+CUST00219,Hazel,Simmons,hazel.simmons219@example.com,555-813-4835,Denver,CO,Standard,2024-09-02 03:11:00,61.2,1.2428837550211995
+CUST00220,Quinn,Johnson,quinn.johnson220@example.com,555-427-8158,Charlotte,NC,Standard,2024-02-13 05:15:46,71.9,1.6244249325202456
+CUST00221,Avery,Turner,avery.turner221@example.com,555-908-5399,Los Angeles,CA,Standard,2025-04-08 22:16:55,83.4,1.3028673392004644
+CUST00222,Hazel,Williams,hazel.williams222@example.com,555-222-5505,Denver,CO,Standard,2025-04-21 20:28:45,65.5,1.0902218980858045
+CUST00223,Harper,Lopez,harper.lopez223@example.com,,Minneapolis,MN,Standard,2025-05-28 10:24:15,59.3,1.1356934157447414
+CUST00224,Hazel,Nguyen,hazel.nguyen224@example.com,555-520-2351,Houston,TX,Business,2024-07-17 02:02:17,33.9,1.324311015712487
+CUST00225,Leo,Foster,leo.foster225@example.com,555-657-8475,Minneapolis,MN,Prime,2024-08-27 15:45:14,77.6,1.2633881215430314
+CUST00226,Logan,Robinson,logan.robinson226@example.com,555-955-1465,Phoenix,AZ,Business,2025-09-21 11:00:23,66.3,2.0683862197419436
+CUST00227,Hazel,Nguyen,hazel.nguyen227@example.com,555-432-5298,Austin,TX,Standard,2025-07-09 00:40:56,52.8,1.9311349847829218
+CUST00228,Maya,Turner,maya.turner228@example.com,555-278-8976,Boston,MA,Standard,2024-02-23 17:50:19,69.9,1.8634756509554877
+CUST00229,Maya,Foster,maya.foster229@example.com,555-289-6986,Boston,MA,Standard,2025-04-17 02:39:59,59.2,1.7163130881417281
+CUST00230,Avery,Patel,avery.patel230@example.com,555-933-7166,Chicago,IL,Standard,2025-07-03 08:10:39,60.1,2.1733845769285165
+CUST00231,Elliott,Johnson,elliott.johnson231@example.com,555-809-3369,Denver,CO,Standard,2025-01-22 08:32:19,77.1,5.172639420172071
+CUST00232,Elliott,Diaz,elliott.diaz232@example.com,555-861-4766,Austin,TX,Standard,2025-03-14 21:36:47,47.9,1.2140240937553395
+CUST00233,Mila,Diaz,mila.diaz233@example.com,555-248-4298,New York,NY,Standard,2024-01-31 15:13:13,83.7,3.309702930279252
+CUST00234,Harper,Lopez,harper.lopez234@example.com,555-479-5692,Portland,OR,Standard,2024-02-19 04:53:01,47.0,1.0084169880560407
+CUST00235,Maya,Garcia,maya.garcia235@example.com,555-411-5159,Miami,FL,Standard,2024-02-22 10:09:07,58.1,5.408515182911586
+CUST00236,Aria,Campbell,aria.campbell236@example.com,555-541-3941,Minneapolis,MN,Prime,2024-05-11 14:03:58,96.8,1.060461830584438
+CUST00237,Luca,Iverson,luca.iverson237@example.com,555-756-3749,Atlanta,GA,Standard,2025-10-25 03:55:06,84.9,1.0685321564196697
+CUST00238,Mason,Nguyen,mason.nguyen238@example.com,,Denver,CO,Business,2025-03-11 08:26:41,69.5,1.3724332869818316
+CUST00239,Avery,Garcia,avery.garcia239@example.com,555-891-4285,Phoenix,AZ,Standard,2025-06-13 21:06:22,53.9,1.096991836154474
+CUST00240,Sage,Williams,sage.williams240@example.com,,Atlanta,GA,Prime,2024-08-06 21:05:30,60.1,1.0068823518012475
+CUST00241,Nova,Patel,nova.patel241@example.com,555-844-8848,Chicago,IL,Prime,2025-09-21 02:30:02,69.1,1.0000395708705645
+CUST00242,Hazel,Kim,hazel.kim242@example.com,555-369-6418,Boston,MA,Prime,2024-06-06 02:33:22,68.6,1.2040829182885886
+CUST00243,Sage,Turner,sage.turner243@example.com,555-658-2203,Los Angeles,CA,Prime,2025-08-29 13:43:19,66.6,2.6400303058568717
+CUST00244,Avery,Iverson,avery.iverson244@example.com,555-561-7244,Atlanta,GA,Prime,2024-02-19 16:15:33,67.5,1.0740557083803879
+CUST00245,Avery,Campbell,avery.campbell245@example.com,555-972-8628,Atlanta,GA,Standard,2024-02-13 01:30:48,64.8,1.6656566236248915
+CUST00246,Avery,Anderson,avery.anderson246@example.com,555-278-3137,Los Angeles,CA,Standard,2024-03-21 09:58:05,46.4,2.6083300846055373
+CUST00247,Mason,Turner,mason.turner247@example.com,,Portland,OR,Standard,2025-06-19 23:46:12,60.3,1.128533809368756
+CUST00248,Logan,Williams,logan.williams248@example.com,555-655-1077,Denver,CO,Standard,2024-07-13 12:58:40,81.7,1.2087572299689273
+CUST00249,Luca,Owens,luca.owens249@example.com,555-290-1425,Portland,OR,Standard,2024-11-14 06:46:16,47.5,16.65941143002994
+CUST00250,Leo,Campbell,leo.campbell250@example.com,555-436-7859,New York,NY,Standard,2024-11-27 04:03:21,65.2,1.9546617855800623
+CUST00251,Quinn,Foster,quinn.foster251@example.com,555-341-9883,Chicago,IL,Standard,2025-06-18 12:39:52,55.7,1.4937015326441587
+CUST00252,Luca,Anderson,luca.anderson252@example.com,555-415-1403,Miami,FL,Standard,2024-09-09 20:11:03,69.7,2.813042449221224
+CUST00253,Quinn,Bennett,quinn.bennett253@example.com,555-468-7731,Chicago,IL,Standard,2024-02-04 06:59:35,62.2,1.0624241843205666
+CUST00254,Elliott,Edwards,elliott.edwards254@example.com,555-285-1646,Phoenix,AZ,Standard,2024-10-03 23:00:41,90.2,2.362603644265986
+CUST00255,Nova,Lopez,nova.lopez255@example.com,555-878-6328,Atlanta,GA,Prime,2024-08-02 03:49:28,75.6,2.1367573022055764
+CUST00256,Luca,Bennett,luca.bennett256@example.com,555-474-7803,Chicago,IL,Prime,2025-05-12 00:46:13,48.3,1.2861763232710626
+CUST00257,Elliott,Williams,elliott.williams257@example.com,555-874-4232,Minneapolis,MN,Standard,2025-05-25 02:18:05,78.1,1.2239003079605644
+CUST00258,Logan,Johnson,logan.johnson258@example.com,555-648-1098,Los Angeles,CA,Standard,2024-03-29 18:15:51,56.4,1.5799960036305392
+CUST00259,Hazel,Foster,hazel.foster259@example.com,555-444-6356,Chicago,IL,Standard,2025-06-20 17:46:00,59.3,2.240396754723229
+CUST00260,Luca,Kim,luca.kim260@example.com,555-357-9920,Boston,MA,Standard,2024-03-16 01:03:48,72.7,2.4406656860402047
+CUST00261,Quinn,Patel,quinn.patel261@example.com,555-975-3318,Portland,OR,Prime,2025-03-01 23:56:35,60.6,3.510694229870226
+CUST00262,Sage,Garcia,sage.garcia262@example.com,555-516-2705,Chicago,IL,,2024-10-05 18:03:06,81.4,1.1182489169348007
+CUST00263,Harper,Anderson,harper.anderson263@example.com,555-602-2115,Phoenix,AZ,Business,2024-08-10 12:03:53,56.4,1.1663140183690743
+CUST00264,Aria,Bennett,aria.bennett264@example.com,555-512-5996,Charlotte,NC,Standard,2024-12-04 18:08:32,58.7,2.119199806714111
+CUST00265,Luca,Simmons,luca.simmons265@example.com,555-688-6367,San Francisco,CA,Prime,2024-08-16 07:43:14,58.2,1.1185216982722503
+CUST00266,Hazel,Campbell,hazel.campbell266@example.com,555-376-8129,Boston,MA,Standard,2025-06-21 06:41:34,59.5,1.0050204835284502
+CUST00267,Luca,Mitchell,luca.mitchell267@example.com,555-752-7776,Denver,CO,Standard,2025-10-09 18:17:31,84.5,1.1415116355245831
+CUST00268,Luca,Harris,luca.harris268@example.com,555-573-9031,Seattle,WA,Prime,2025-07-05 07:05:47,77.4,1.2229628055084638
+CUST00269,Jude,Patel,jude.patel269@example.com,555-511-8251,Atlanta,GA,Standard,2024-11-06 15:45:28,93.6,1.2247366715279353
+CUST00270,Avery,Bennett,avery.bennett270@example.com,555-362-3225,Boston,MA,Prime,2024-12-17 14:22:51,100.0,1.8685295744367638
+CUST00271,Mila,Simmons,mila.simmons271@example.com,555-620-6002,Phoenix,AZ,Standard,2024-11-11 17:07:02,52.5,1.7573367762077958
+CUST00272,Elliott,Nguyen,elliott.nguyen272@example.com,555-796-3676,New York,NY,Standard,2025-06-21 01:44:20,69.1,1.3900602176552466
+CUST00273,Harper,Iverson,harper.iverson273@example.com,555-897-3967,Chicago,IL,Standard,2025-01-17 22:34:30,50.4,2.058326015125581
+CUST00274,Harper,Edwards,harper.edwards274@example.com,555-626-9386,San Francisco,CA,Prime,2024-11-25 03:09:55,56.3,1.4519074780815826
+CUST00275,Hazel,Williams,hazel.williams275@example.com,555-630-7136,Denver,CO,Standard,2024-10-18 16:07:40,58.5,1.7893055952906154
+CUST00276,Kai,Garcia,kai.garcia276@example.com,555-925-9770,Miami,FL,Prime,2024-09-26 15:41:53,52.1,5.739908821146086
+CUST00277,Kai,Johnson,kai.johnson277@example.com,555-599-4751,Miami,FL,Prime,2025-04-15 06:25:55,52.2,2.194479217023767
+CUST00278,Beau,Harris,beau.harris278@example.com,555-357-5836,Portland,OR,Prime,2024-11-02 06:17:45,65.8,1.190611672889153
+CUST00279,Kai,Edwards,kai.edwards279@example.com,555-933-5383,New York,NY,Standard,2025-06-29 10:57:31,49.7,1.1000232265155452
+CUST00280,Leo,Iverson,leo.iverson280@example.com,555-478-1965,Los Angeles,CA,Prime,2025-07-12 06:30:00,80.6,4.854187923326881
+CUST00281,Logan,Diaz,logan.diaz281@example.com,555-511-3130,Phoenix,AZ,Business,2024-10-31 04:20:48,54.2,1.821704809822619
+CUST00282,Maya,Anderson,maya.anderson282@example.com,555-980-5748,Miami,FL,Standard,2025-09-02 21:12:23,100.0,2.6970645425601947
+CUST00283,Jude,Foster,jude.foster283@example.com,555-309-1606,Minneapolis,MN,Standard,2024-05-20 13:45:50,61.2,1.6215807794361974
+CUST00284,Mason,Campbell,mason.campbell284@example.com,555-879-9382,Miami,FL,Standard,2025-09-17 14:50:34,69.1,1.6239446907995305
+CUST00285,Luca,Iverson,luca.iverson285@example.com,555-809-2114,Denver,CO,Standard,2024-08-05 22:19:07,48.6,54.77953254404323
+CUST00286,Beau,Simmons,beau.simmons286@example.com,555-278-2781,San Francisco,CA,Prime,2025-01-25 14:02:47,93.6,3.969992610591684
+CUST00287,Logan,Diaz,logan.diaz287@example.com,555-800-7887,Chicago,IL,Standard,2024-07-30 05:02:56,84.8,1.0374014127690252
+CUST00288,Mason,Anderson,mason.anderson288@example.com,555-869-1872,Boston,MA,Standard,2024-11-08 12:47:24,72.5,1.110838586502571
+CUST00289,Avery,Campbell,avery.campbell289@example.com,555-322-9101,Boston,MA,Standard,2024-09-04 07:11:03,47.8,1.2823163970341538
+CUST00290,Nova,Kim,nova.kim290@example.com,555-942-7530,Miami,FL,Standard,2025-04-25 15:33:41,71.2,1.2665663412358088
+CUST00291,Logan,Foster,logan.foster291@example.com,555-284-1617,Austin,TX,Standard,2024-03-22 21:07:26,51.2,1.11533325371487
+CUST00292,Beau,Johnson,beau.johnson292@example.com,555-244-7225,Phoenix,AZ,Prime,2025-07-19 16:31:50,89.9,1.850644127538467
+CUST00293,Kai,Anderson,kai.anderson293@example.com,555-875-6684,San Francisco,CA,Standard,2025-08-30 13:22:24,80.1,1.361547890786799
+CUST00294,Quinn,Garcia,quinn.garcia294@example.com,555-409-7815,Phoenix,AZ,Standard,2025-01-24 17:53:44,69.4,3.339324500504014
+CUST00295,Beau,Iverson,beau.iverson295@example.com,,Boston,MA,Prime,2025-01-14 17:00:25,31.5,1.274192461914657
+CUST00296,Leo,Iverson,leo.iverson296@example.com,555-912-7464,Miami,FL,Standard,2025-04-22 06:54:32,53.2,1.5133599428727909
+CUST00297,Kai,Lopez,kai.lopez297@example.com,555-902-6275,Austin,TX,Standard,2024-06-06 05:00:11,78.3,1.3552966166462717
+CUST00298,Logan,Patel,logan.patel298@example.com,555-574-3901,Denver,CO,Standard,2025-05-24 01:50:57,86.2,1.8047928295776843
+CUST00299,Logan,Johnson,logan.johnson299@example.com,555-936-7274,Phoenix,AZ,Business,2024-06-18 17:34:05,84.6,1.174086018177658
+CUST00300,Leo,Robinson,leo.robinson300@example.com,555-352-9611,New York,NY,Prime,2025-04-07 05:10:29,44.1,2.670982910634192
+CUST00301,Avery,Kim,avery.kim301@example.com,555-247-6287,Seattle,WA,Standard,2024-08-13 06:20:40,72.5,6.68588087972173
+CUST00302,Avery,Foster,avery.foster302@example.com,,Austin,TX,Standard,2025-05-21 18:42:15,83.2,1.0391485671930798
+CUST00303,Elliott,Edwards,elliott.edwards303@example.com,555-529-4933,New York,NY,,2025-06-19 11:39:20,43.1,1.002424925345341
+CUST00304,Maya,Garcia,maya.garcia304@example.com,555-736-7804,Charlotte,NC,Standard,2024-06-12 07:47:05,67.9,1.343839940905609
+CUST00305,Mila,Lopez,mila.lopez305@example.com,555-503-9978,Boston,MA,Standard,2025-02-28 12:58:41,72.1,1.5363623354056053
+CUST00306,Beau,Edwards,beau.edwards306@example.com,555-598-2443,Chicago,IL,Business,2024-12-14 11:04:19,63.5,2.0556524452149136
+CUST00307,Jude,Turner,jude.turner307@example.com,555-205-2821,Phoenix,AZ,Prime,2024-08-05 21:24:01,40.2,1.3454981404310278
+CUST00308,Mason,Johnson,mason.johnson308@example.com,555-752-5854,Boston,MA,Standard,2025-02-09 21:41:11,63.1,1.413259094564581
+CUST00309,Zoe,Simmons,zoe.simmons309@example.com,555-469-5331,Phoenix,AZ,Prime,2025-10-26 07:29:20,63.1,1.6760205002434934
+CUST00310,Logan,Nguyen,logan.nguyen310@example.com,555-869-6143,Los Angeles,CA,Business,2024-02-01 14:00:05,65.8,1.3224788819804587
+CUST00311,Aria,Garcia,aria.garcia311@example.com,555-246-1441,Atlanta,GA,Standard,2025-10-03 10:39:09,59.5,6.663554406252327
+CUST00312,Mason,Edwards,mason.edwards312@example.com,555-585-4638,Minneapolis,MN,Standard,2025-07-30 23:02:27,61.4,1.037745540138339
+CUST00313,Zoe,Owens,zoe.owens313@example.com,555-879-6246,Los Angeles,CA,Business,2025-01-03 06:28:26,67.4,1.0691210186336817
+CUST00314,Quinn,Garcia,quinn.garcia314@example.com,555-804-6266,Phoenix,AZ,,2025-02-23 19:20:09,74.6,1.5134802676208372
+CUST00315,Isla,Edwards,isla.edwards315@example.com,555-475-6915,Houston,TX,Prime,2024-09-22 21:54:56,63.4,1.1877358826907132
+CUST00316,Mila,Turner,mila.turner316@example.com,,Atlanta,GA,Standard,2024-04-22 12:26:05,61.9,2.6136112561441496
+CUST00317,Kai,Johnson,kai.johnson317@example.com,555-351-6773,Minneapolis,MN,Standard,2025-01-30 04:09:30,69.4,1.2674119268805295
+CUST00318,Aria,Anderson,aria.anderson318@example.com,555-428-8111,Minneapolis,MN,Prime,2025-07-05 15:39:07,39.2,1.1354827789982496
+CUST00319,Nova,Johnson,nova.johnson319@example.com,555-838-6622,San Francisco,CA,Standard,2024-06-26 16:17:01,75.2,1.1031000251989163
+CUST00320,Leo,Johnson,leo.johnson320@example.com,555-956-5837,Portland,OR,,2025-05-03 04:47:08,68.0,1.7120312901925483
+CUST00321,Maya,Simmons,maya.simmons321@example.com,555-220-6455,Phoenix,AZ,Standard,2025-05-23 00:07:32,68.6,1.1043148810507633
+CUST00322,Isla,Owens,isla.owens322@example.com,555-821-1910,Los Angeles,CA,Standard,2025-05-29 13:16:54,82.4,1.369614554330669
+CUST00323,Jude,Diaz,jude.diaz323@example.com,555-283-3458,Atlanta,GA,Standard,2024-09-04 06:14:26,38.7,1.8873126627725911
+CUST00324,Harper,Diaz,harper.diaz324@example.com,555-874-5746,Charlotte,NC,Standard,2024-10-07 12:21:47,38.4,2.048309590308627
+CUST00325,Elliott,Mitchell,elliott.mitchell325@example.com,555-980-8856,San Francisco,CA,Standard,2024-10-22 23:01:50,72.1,1.3051936510675812
+CUST00326,Sage,Anderson,sage.anderson326@example.com,555-643-7110,Houston,TX,Standard,2025-07-29 20:02:58,67.9,1.0265480510820786
+CUST00327,Kai,Garcia,kai.garcia327@example.com,555-464-1813,Houston,TX,Standard,2025-08-28 09:18:03,70.6,1.2848446244393252
+CUST00328,Finn,Campbell,finn.campbell328@example.com,555-518-6329,New York,NY,Prime,2024-10-21 13:31:37,61.1,1.3522404974583757
+CUST00329,Jude,Anderson,jude.anderson329@example.com,555-345-2995,Chicago,IL,Standard,2025-10-11 19:34:12,78.0,1.4104495669057973
+CUST00330,Isla,Turner,isla.turner330@example.com,555-211-7605,Boston,MA,Standard,2025-01-29 13:19:42,82.0,1.1637429899912781
+CUST00331,Kai,Bennett,kai.bennett331@example.com,555-918-8446,Boston,MA,Standard,2024-10-03 01:14:49,75.3,10.350290692792202
+CUST00332,Hazel,Anderson,hazel.anderson332@example.com,555-503-6340,Seattle,WA,Standard,2024-01-31 09:51:01,64.1,2.157648767859117
+CUST00333,Nova,Turner,nova.turner333@example.com,555-967-6321,Phoenix,AZ,Prime,2025-02-24 11:27:38,36.4,1.0534714619221692
+CUST00334,Leo,Diaz,leo.diaz334@example.com,555-436-4046,Austin,TX,Standard,2025-03-18 01:46:26,79.5,1.0481494051599791
+CUST00335,Jude,Robinson,jude.robinson335@example.com,555-780-5015,Denver,CO,Standard,2025-10-10 19:06:50,86.3,1.3937237908261255
+CUST00336,Sage,Anderson,sage.anderson336@example.com,,Austin,TX,Business,2025-05-03 21:56:38,77.7,2.43437244078256
+CUST00337,Mason,Diaz,mason.diaz337@example.com,555-228-7509,San Francisco,CA,Prime,2024-02-18 23:05:04,54.8,1.0493294965338584
+CUST00338,Harper,Campbell,harper.campbell338@example.com,,Phoenix,AZ,Prime,2025-01-27 09:11:21,78.1,2.4513433639820357
+CUST00339,Mila,Owens,mila.owens339@example.com,555-411-4313,Houston,TX,Prime,2025-05-19 15:15:02,80.9,1.812690229140776
+CUST00340,Kai,Mitchell,kai.mitchell340@example.com,555-463-1453,San Francisco,CA,Business,2024-12-13 07:13:33,91.4,2.5280515987523815
+CUST00341,Hazel,Johnson,hazel.johnson341@example.com,555-825-2286,Atlanta,GA,Standard,2024-10-31 08:31:48,54.9,2.6131463897814657
+CUST00342,Jude,Edwards,jude.edwards342@example.com,555-500-2737,Phoenix,AZ,Standard,2025-07-01 13:11:08,64.6,2.1608527282374497
+CUST00343,Sage,Bennett,sage.bennett343@example.com,555-328-4360,Atlanta,GA,Standard,2025-02-24 15:59:50,79.2,1.691459855701121
+CUST00344,Mila,Lopez,mila.lopez344@example.com,555-934-9496,Miami,FL,Standard,2025-04-10 09:31:55,68.9,3.1992539614233833
+CUST00345,Harper,Edwards,harper.edwards345@example.com,555-504-5545,Charlotte,NC,Standard,2024-11-22 13:30:02,51.2,1.743041858380637
+CUST00346,Harper,Lopez,harper.lopez346@example.com,555-987-3113,Houston,TX,Standard,2024-07-26 16:32:36,74.2,1.605291421244918
+CUST00347,Quinn,Nguyen,quinn.nguyen347@example.com,,San Francisco,CA,Prime,2024-12-27 16:46:50,76.7,1.5172355775912307
+CUST00348,Harper,Robinson,harper.robinson348@example.com,555-380-4044,San Francisco,CA,Prime,2025-10-04 20:20:55,69.3,2.1770773530880687
+CUST00349,Sage,Johnson,sage.johnson349@example.com,555-229-8340,Chicago,IL,Prime,2025-02-19 02:32:54,71.3,1.213779169161834
+CUST00350,Nova,Anderson,nova.anderson350@example.com,555-883-4449,Chicago,IL,Standard,2025-04-26 22:38:58,64.1,10.862224554538207
+CUST00351,Logan,Foster,logan.foster351@example.com,555-868-7951,Miami,FL,Standard,2024-04-19 07:42:11,90.2,2.4454245218839277
+CUST00352,Finn,Simmons,finn.simmons352@example.com,555-840-8223,New York,NY,Standard,2025-10-23 07:01:53,54.5,1.1045787724099745
+CUST00353,Leo,Kim,leo.kim353@example.com,555-658-1997,Phoenix,AZ,Standard,2024-07-05 08:45:33,59.2,2.024519938290837
+CUST00354,Jude,Mitchell,jude.mitchell354@example.com,555-937-6477,Denver,CO,Business,2025-10-12 15:15:48,68.2,2.080974000725542
+CUST00355,Aria,Johnson,aria.johnson355@example.com,555-920-9630,San Francisco,CA,Prime,2024-11-10 20:11:48,81.2,1.075619358220671
+CUST00356,Leo,Diaz,leo.diaz356@example.com,555-349-4618,San Francisco,CA,Business,2025-09-09 04:23:58,45.5,1.365564468010646
+CUST00357,Jude,Simmons,jude.simmons357@example.com,,Chicago,IL,Prime,2025-08-22 20:49:51,48.3,1.2095768759319836
+CUST00358,Leo,Patel,leo.patel358@example.com,555-972-9308,Charlotte,NC,Business,2025-05-27 16:22:40,37.4,1.1183526338846042
+CUST00359,Quinn,Williams,quinn.williams359@example.com,555-944-8952,Los Angeles,CA,Standard,2025-02-23 10:12:31,68.5,1.1781438989080553
+CUST00360,Jude,Simmons,jude.simmons360@example.com,555-718-5698,Portland,OR,Standard,2025-07-26 08:48:24,51.2,2.1399727577136787
+CUST00361,Mason,Foster,mason.foster361@example.com,555-992-5969,Austin,TX,Standard,2024-05-20 00:24:33,62.2,1.4788735292823894
+CUST00362,Jude,Foster,jude.foster362@example.com,555-713-2905,Charlotte,NC,Standard,2024-03-15 21:52:44,77.9,1.2137756225239038
+CUST00363,Luca,Edwards,luca.edwards363@example.com,555-796-8374,Houston,TX,Standard,2025-01-12 04:50:14,58.4,1.1366865376270865
+CUST00364,Elliott,Turner,elliott.turner364@example.com,555-742-5486,Charlotte,NC,Standard,2025-07-01 11:49:08,71.5,2.722520010717355
+CUST00365,Sage,Lopez,sage.lopez365@example.com,555-358-1304,Los Angeles,CA,Business,2025-06-03 01:48:51,63.5,1.408516649681771
+CUST00366,Isla,Johnson,isla.johnson366@example.com,555-701-7146,Miami,FL,Standard,2025-01-02 07:48:21,78.1,1.956920035779815
+CUST00367,Leo,Williams,leo.williams367@example.com,555-817-9553,Miami,FL,Business,2024-12-28 19:51:55,75.1,1.361690880358873
+CUST00368,Finn,Mitchell,finn.mitchell368@example.com,555-597-8461,Phoenix,AZ,Prime,2025-02-23 16:34:50,57.6,1.1804900354633383
+CUST00369,Sage,Turner,sage.turner369@example.com,555-772-3494,New York,NY,Standard,2025-08-07 19:18:54,65.5,2.1779918575171484
+CUST00370,Avery,Williams,avery.williams370@example.com,555-875-1479,Portland,OR,Prime,2025-07-21 22:06:17,83.7,1.4945015187388462
+CUST00371,Nova,Bennett,nova.bennett371@example.com,555-678-9462,Seattle,WA,Standard,2024-04-10 01:40:58,73.9,1.776273480318352
+CUST00372,Jude,Harris,jude.harris372@example.com,555-726-9432,Atlanta,GA,Standard,2025-02-14 16:17:11,47.0,2.8600665895880026
+CUST00373,Mila,Owens,mila.owens373@example.com,555-244-5791,Denver,CO,Standard,2024-09-30 10:06:04,77.8,4.180793164305965
+CUST00374,Mila,Robinson,mila.robinson374@example.com,555-823-6780,Seattle,WA,Business,2025-06-24 19:47:11,51.7,2.0302859457164555
+CUST00375,Harper,Campbell,harper.campbell375@example.com,,Charlotte,NC,Standard,2024-12-19 07:28:13,89.2,1.720062208348438
+CUST00376,Elliott,Garcia,elliott.garcia376@example.com,555-745-4777,Los Angeles,CA,Standard,2025-10-25 11:14:21,83.4,2.42075661504993
+CUST00377,Logan,Kim,logan.kim377@example.com,555-896-2074,Portland,OR,Prime,2024-11-02 06:08:26,72.3,1.1970436673120761
+CUST00378,Isla,Patel,isla.patel378@example.com,555-403-1870,Portland,OR,Prime,2025-04-08 22:50:41,70.4,1.2410787748072594
+CUST00379,Zoe,Campbell,zoe.campbell379@example.com,555-760-3094,Seattle,WA,Standard,2024-04-09 09:16:59,64.9,2.0709449060303164
+CUST00380,Isla,Mitchell,isla.mitchell380@example.com,555-453-8528,Houston,TX,Standard,2025-09-17 18:40:30,78.2,1.2393353788898285
+CUST00381,Isla,Foster,isla.foster381@example.com,555-487-2312,New York,NY,Standard,2024-05-08 02:30:35,62.4,1.2352543852699482
+CUST00382,Beau,Edwards,beau.edwards382@example.com,555-216-3040,San Francisco,CA,Prime,2024-09-28 18:42:34,71.5,3.2588819535104445
+CUST00383,Kai,Kim,kai.kim383@example.com,555-930-5936,San Francisco,CA,Standard,2025-07-19 05:41:55,81.1,2.559770464171032
+CUST00384,Leo,Iverson,leo.iverson384@example.com,555-994-2935,Houston,TX,Standard,2025-10-10 04:20:25,59.6,1.2478200242820416
+CUST00385,Isla,Mitchell,isla.mitchell385@example.com,555-480-2468,New York,NY,Standard,2024-12-05 12:31:01,58.8,1.400276991287213
+CUST00386,Hazel,Garcia,hazel.garcia386@example.com,555-518-6069,Los Angeles,CA,Standard,2024-12-05 17:40:54,50.1,2.634170906120831
+CUST00387,Leo,Robinson,leo.robinson387@example.com,555-845-4312,Los Angeles,CA,Standard,2024-03-02 03:12:25,52.0,1.0563330473285417
+CUST00388,Finn,Bennett,finn.bennett388@example.com,555-816-6634,Austin,TX,Standard,2025-10-17 11:59:57,40.6,2.0316033195199776
+CUST00389,Elliott,Simmons,elliott.simmons389@example.com,555-433-9208,Charlotte,NC,Standard,2024-02-10 12:54:35,78.9,1.109868346420913
+CUST00390,Aria,Anderson,aria.anderson390@example.com,555-546-2358,Chicago,IL,Standard,2024-02-16 16:03:21,95.1,2.9604512375041745
+CUST00391,Finn,Owens,finn.owens391@example.com,555-969-9219,Portland,OR,Standard,2024-11-28 13:13:07,89.4,1.4277312744093218
+CUST00392,Kai,Garcia,kai.garcia392@example.com,555-239-9121,Chicago,IL,Standard,2024-02-02 07:43:00,43.6,1.1024132234470407
+CUST00393,Mason,Harris,mason.harris393@example.com,555-956-8460,Seattle,WA,Prime,2024-05-15 00:54:43,78.9,1.0002690517309714
+CUST00394,Jude,Anderson,jude.anderson394@example.com,555-403-6680,Boston,MA,Business,2025-03-07 02:42:46,89.3,1.018203722622079
+CUST00395,Kai,Owens,kai.owens395@example.com,555-630-6580,Minneapolis,MN,Standard,2025-04-25 13:48:41,61.1,1.2467048738854216
+CUST00396,Leo,Diaz,leo.diaz396@example.com,555-692-6752,Charlotte,NC,Business,2024-08-08 12:47:18,69.5,2.34948584217807
+CUST00397,Kai,Nguyen,kai.nguyen397@example.com,555-610-7213,New York,NY,Standard,2025-06-22 05:04:50,37.9,1.0202886643745201
+CUST00398,Zoe,Owens,zoe.owens398@example.com,555-620-1148,Chicago,IL,Standard,2025-02-22 07:55:24,72.0,2.102259148186351
+CUST00399,Quinn,Robinson,quinn.robinson399@example.com,555-228-9621,Phoenix,AZ,Prime,2024-06-24 21:09:29,52.0,3.4660460387687175
+CUST00400,Kai,Owens,kai.owens400@example.com,555-926-6269,Phoenix,AZ,Prime,2025-04-30 06:01:36,71.0,1.2691015894664834
+CUST00401,Luca,Garcia,luca.garcia401@example.com,555-339-8032,San Francisco,CA,Prime,2025-02-12 09:37:32,44.6,2.1021850567249776
+CUST00402,Beau,Owens,beau.owens402@example.com,555-314-4395,Portland,OR,Standard,2025-07-02 22:33:30,76.1,1.009155548572321
+CUST00403,Isla,Robinson,isla.robinson403@example.com,555-463-1111,Phoenix,AZ,,2024-05-08 16:33:46,83.4,1.0748330332008185
+CUST00404,Maya,Garcia,maya.garcia404@example.com,555-844-5587,San Francisco,CA,Standard,2024-06-26 12:23:17,56.3,1.172060054871735
+CUST00405,Harper,Campbell,harper.campbell405@example.com,555-452-5564,Miami,FL,Standard,2024-08-11 23:44:36,50.9,1.360533798156176
+CUST00406,Sage,Simmons,sage.simmons406@example.com,555-200-4932,Miami,FL,Standard,2024-09-05 03:56:20,35.7,1.9895174281634198
+CUST00407,Maya,Campbell,maya.campbell407@example.com,555-615-4057,Denver,CO,Business,2025-08-20 22:34:03,64.0,2.628471737736394
+CUST00408,Kai,Lopez,kai.lopez408@example.com,555-863-3248,Chicago,IL,Standard,2025-05-13 02:15:22,59.3,1.3024853627406956
+CUST00409,Beau,Edwards,beau.edwards409@example.com,555-310-5747,San Francisco,CA,Prime,2025-01-12 16:17:17,44.7,1.4913852081763657
+CUST00410,Kai,Campbell,kai.campbell410@example.com,555-908-4377,New York,NY,Standard,2025-01-10 08:23:58,74.8,9.305941110732324
+CUST00411,Nova,Patel,nova.patel411@example.com,555-237-9728,Chicago,IL,Prime,2025-08-19 01:59:20,61.3,1.5533291244811622
+CUST00412,Aria,Campbell,aria.campbell412@example.com,555-554-2556,Houston,TX,Prime,2024-11-11 12:02:44,51.9,1.3442780675138146
+CUST00413,Elliott,Nguyen,elliott.nguyen413@example.com,555-691-3876,Phoenix,AZ,Prime,2024-06-22 22:24:01,59.7,2.6058672409393617
+CUST00414,Finn,Nguyen,finn.nguyen414@example.com,555-949-3645,Los Angeles,CA,Standard,2024-04-27 11:29:04,84.1,20.76678855518083
+CUST00415,Kai,Bennett,kai.bennett415@example.com,555-639-5889,New York,NY,Standard,2024-08-28 21:15:11,77.0,1.3495570727456003
+CUST00416,Luca,Diaz,luca.diaz416@example.com,555-393-5493,Minneapolis,MN,Standard,2025-03-23 10:54:24,66.0,1.8461096249734228
+CUST00417,Zoe,Patel,zoe.patel417@example.com,555-287-6793,San Francisco,CA,Standard,2024-11-26 22:31:19,77.3,3.92591732458015
+CUST00418,Mila,Kim,mila.kim418@example.com,555-805-9549,Los Angeles,CA,Standard,2024-10-26 12:27:29,50.6,1.2820033799898884
+CUST00419,Avery,Campbell,avery.campbell419@example.com,555-460-3566,Phoenix,AZ,Standard,2024-12-02 18:30:28,68.5,1.3868771479935205
+CUST00420,Harper,Williams,harper.williams420@example.com,555-638-7234,Miami,FL,Standard,2025-10-14 22:40:46,70.2,1.5408709336016362
+CUST00421,Logan,Foster,logan.foster421@example.com,555-992-1225,Charlotte,NC,Standard,2025-10-29 11:55:45,61.0,1.6097950284876232
+CUST00422,Logan,Anderson,logan.anderson422@example.com,555-390-3361,Minneapolis,MN,Standard,2024-05-13 01:34:52,74.5,2.1030518874240784
+CUST00423,Maya,Turner,maya.turner423@example.com,555-404-5173,Portland,OR,Business,2024-04-13 03:08:00,56.3,1.9484110944370188
+CUST00424,Luca,Anderson,luca.anderson424@example.com,555-897-1278,Boston,MA,Standard,2024-07-05 02:42:45,75.6,1.354274327909595
+CUST00425,Luca,Lopez,luca.lopez425@example.com,555-851-6558,Denver,CO,Business,2025-07-28 09:44:08,76.3,4.164964466818321
+CUST00426,Logan,Williams,logan.williams426@example.com,555-691-7104,Chicago,IL,Business,2024-11-19 15:07:32,24.2,1.3718308716464842
+CUST00427,Logan,Lopez,logan.lopez427@example.com,555-292-7719,Austin,TX,Standard,2025-08-04 21:25:39,85.9,1.1612333951162341
+CUST00428,Nova,Lopez,nova.lopez428@example.com,555-398-5648,Austin,TX,Prime,2025-03-19 06:34:29,22.3,1.7209182033762445
+CUST00429,Isla,Harris,isla.harris429@example.com,555-740-6434,New York,NY,Standard,2025-01-18 11:51:15,58.8,2.771604714597056
+CUST00430,Finn,Campbell,finn.campbell430@example.com,555-458-4564,Minneapolis,MN,Prime,2024-07-28 21:18:43,83.4,1.1897437960436348
+CUST00431,Mila,Lopez,mila.lopez431@example.com,555-580-1371,Los Angeles,CA,Standard,2024-09-06 20:09:14,63.2,1.6440547443116713
+CUST00432,Mason,Simmons,mason.simmons432@example.com,555-780-1899,Portland,OR,Standard,2024-05-04 09:23:55,46.0,1.2484824663050182
+CUST00433,Beau,Bennett,beau.bennett433@example.com,555-566-6894,Austin,TX,Standard,2024-12-27 18:51:05,51.6,1.0184648439622
+CUST00434,Finn,Simmons,finn.simmons434@example.com,555-264-9959,Los Angeles,CA,Standard,2024-07-28 03:48:36,83.4,1.1671013573297158
+CUST00435,Logan,Iverson,logan.iverson435@example.com,555-501-1142,Denver,CO,Business,2024-08-04 21:17:04,39.2,1.9165226013431003
+CUST00436,Beau,Kim,beau.kim436@example.com,,Los Angeles,CA,Prime,2024-02-25 06:29:27,84.9,2.1830864502940783
+CUST00437,Sage,Diaz,sage.diaz437@example.com,555-711-7758,Boston,MA,Prime,2025-06-24 15:06:42,67.2,1.1584954166099113
+CUST00438,Avery,Mitchell,avery.mitchell438@example.com,555-580-8440,Charlotte,NC,Business,2025-09-22 04:30:52,50.1,1.7381865793473563
+CUST00439,Jude,Diaz,jude.diaz439@example.com,555-495-5906,Los Angeles,CA,Prime,2024-12-14 09:36:33,59.3,1.3656546517472927
+CUST00440,Luca,Foster,luca.foster440@example.com,555-326-6578,Seattle,WA,Standard,2025-01-07 12:35:24,52.7,1.6750341794659027
+CUST00441,Beau,Owens,beau.owens441@example.com,555-409-7269,San Francisco,CA,Prime,2025-09-13 14:42:56,81.0,1.0218711488074914
+CUST00442,Maya,Bennett,maya.bennett442@example.com,555-840-8729,Phoenix,AZ,Standard,2024-12-22 20:05:55,79.0,1.091326354149962
+CUST00443,Jude,Iverson,jude.iverson443@example.com,555-942-2100,Los Angeles,CA,Standard,2025-03-03 21:35:40,42.2,1.128125071426443
+CUST00444,Zoe,Lopez,zoe.lopez444@example.com,555-310-9334,Miami,FL,Standard,2024-10-30 13:16:11,61.9,1.2093403166397394
+CUST00445,Beau,Campbell,beau.campbell445@example.com,555-504-1234,Miami,FL,Business,2024-12-24 15:36:04,55.1,1.3556849780657712
+CUST00446,Mason,Foster,mason.foster446@example.com,555-429-8524,Atlanta,GA,Standard,2024-12-29 11:18:34,87.4,1.3724892980569507
+CUST00447,Elliott,Garcia,elliott.garcia447@example.com,555-483-1690,Phoenix,AZ,Standard,2025-04-29 08:57:34,47.7,1.3632526772392155
+CUST00448,Leo,Nguyen,leo.nguyen448@example.com,555-776-2751,San Francisco,CA,Standard,2025-02-20 01:49:09,92.1,1.0806692616628149
+CUST00449,Hazel,Williams,hazel.williams449@example.com,555-481-1035,Miami,FL,Standard,2024-12-18 00:18:57,67.5,4.981092132664556
+CUST00450,Harper,Robinson,harper.robinson450@example.com,,Phoenix,AZ,Standard,2024-03-19 11:06:27,50.6,1.2623254387624672
+CUST00451,Kai,Diaz,kai.diaz451@example.com,555-892-4008,San Francisco,CA,Prime,2025-08-30 23:30:33,57.8,1.5622430622404506
+CUST00452,Zoe,Anderson,zoe.anderson452@example.com,555-363-2493,Charlotte,NC,Prime,2025-08-20 14:38:28,56.0,3.011255351545556
+CUST00453,Kai,Bennett,kai.bennett453@example.com,555-359-5059,Miami,FL,Standard,2024-05-27 20:39:47,48.9,1.079015228726976
+CUST00454,Quinn,Lopez,quinn.lopez454@example.com,555-269-4620,New York,NY,Standard,2024-08-05 10:13:43,69.4,1.5920652183363577
+CUST00455,Logan,Diaz,logan.diaz455@example.com,555-882-7908,Boston,MA,Standard,2025-10-13 23:16:31,49.6,1.3185857216392238
+CUST00456,Quinn,Edwards,quinn.edwards456@example.com,555-709-9037,Boston,MA,Standard,2024-08-23 03:48:39,35.3,2.5408285042126457
+CUST00457,Jude,Robinson,jude.robinson457@example.com,555-823-6872,Chicago,IL,Standard,2025-07-02 23:45:15,62.3,1.442163744630983
+CUST00458,Aria,Simmons,aria.simmons458@example.com,555-889-2119,Atlanta,GA,Prime,2025-06-16 02:14:20,41.0,1.2716093279273222
+CUST00459,Jude,Robinson,jude.robinson459@example.com,555-853-3658,Austin,TX,Standard,2025-08-03 00:12:24,56.7,1.0074405073397545
+CUST00460,Finn,Foster,finn.foster460@example.com,555-785-9218,Los Angeles,CA,Standard,2024-02-10 05:23:15,54.4,4.4867373571232845
+CUST00461,Aria,Mitchell,aria.mitchell461@example.com,555-596-1798,Minneapolis,MN,Standard,2024-12-04 13:52:28,54.9,1.0654270832737371
+CUST00462,Hazel,Mitchell,hazel.mitchell462@example.com,555-495-4661,Chicago,IL,Standard,2025-01-26 08:40:49,98.0,1.721460348476337
+CUST00463,Harper,Diaz,harper.diaz463@example.com,555-948-9481,Portland,OR,Standard,2025-07-18 23:19:22,68.8,1.2289029565816545
+CUST00464,Beau,Lopez,beau.lopez464@example.com,555-654-9555,Denver,CO,Business,2024-06-22 10:25:42,71.7,6.237988413467297
+CUST00465,Aria,Kim,aria.kim465@example.com,555-548-4700,New York,NY,Prime,2024-08-14 00:41:14,41.4,1.0969299601391558
+CUST00466,Zoe,Harris,zoe.harris466@example.com,555-868-7005,San Francisco,CA,Business,2024-05-24 22:57:23,58.2,4.5067951963423365
+CUST00467,Sage,Patel,sage.patel467@example.com,555-617-5110,Chicago,IL,Business,2025-05-31 21:14:14,71.2,9.95262837044523
+CUST00468,Leo,Nguyen,leo.nguyen468@example.com,555-763-7780,Boston,MA,Standard,2025-10-30 06:42:31,52.6,1.1918847282937375
+CUST00469,Finn,Kim,finn.kim469@example.com,555-591-1284,Chicago,IL,Business,2024-04-29 17:56:37,81.6,1.063982076485972
+CUST00470,Avery,Owens,avery.owens470@example.com,555-281-2297,Charlotte,NC,Standard,2024-06-27 23:03:29,50.0,1.8049360775678058
+CUST00471,Hazel,Patel,hazel.patel471@example.com,555-569-6527,Portland,OR,Standard,2024-08-14 04:56:53,63.7,1.1852076679957293
+CUST00472,Elliott,Lopez,elliott.lopez472@example.com,555-842-3092,Austin,TX,Standard,2025-08-21 02:10:01,59.2,1.2433524527162891
+CUST00473,Aria,Foster,aria.foster473@example.com,555-828-6993,Denver,CO,Standard,2024-11-10 19:45:22,70.5,2.1202970805463717
+CUST00474,Kai,Patel,kai.patel474@example.com,555-241-4160,Miami,FL,Standard,2024-07-29 03:45:27,58.4,3.245619756171836
+CUST00475,Mila,Owens,mila.owens475@example.com,555-441-8978,Atlanta,GA,Standard,2024-08-23 23:05:42,63.9,1.6763879412580776
+CUST00476,Mason,Williams,mason.williams476@example.com,555-936-8372,Portland,OR,Prime,2024-10-04 07:17:40,64.5,2.490740010663911
+CUST00477,Beau,Campbell,beau.campbell477@example.com,555-621-5435,Austin,TX,Prime,2024-04-29 17:19:33,57.0,1.0702163286044575
+CUST00478,Mason,Iverson,mason.iverson478@example.com,555-448-7955,New York,NY,Standard,2025-07-08 01:07:34,75.3,4.0193044355147345
+CUST00479,Jude,Turner,jude.turner479@example.com,555-268-3439,Atlanta,GA,Standard,2024-10-26 19:22:11,71.6,1.0795151786011208
+CUST00480,Luca,Kim,luca.kim480@example.com,555-308-5447,Los Angeles,CA,Prime,2024-07-13 00:22:53,66.7,1.0685942420034824
+CUST00481,Sage,Turner,sage.turner481@example.com,555-439-2777,Phoenix,AZ,Standard,2025-05-10 11:15:42,61.5,1.1848732179690291
+CUST00482,Quinn,Anderson,quinn.anderson482@example.com,555-500-8747,Austin,TX,Standard,2025-05-21 05:37:55,79.9,1.516455879764629
+CUST00483,Quinn,Anderson,quinn.anderson483@example.com,555-645-8406,Houston,TX,Standard,2024-05-09 01:38:22,64.5,1.1066884916166553
+CUST00484,Isla,Patel,isla.patel484@example.com,555-930-9118,Portland,OR,Standard,2024-03-18 02:26:53,63.4,4.185766235316282
+CUST00485,Elliott,Harris,elliott.harris485@example.com,555-480-8896,Denver,CO,Standard,2024-02-29 00:28:12,69.6,1.1504498005470862
+CUST00486,Luca,Kim,luca.kim486@example.com,555-926-9635,Houston,TX,Prime,2025-06-03 07:22:29,93.4,3.2933024910618007
+CUST00487,Luca,Iverson,luca.iverson487@example.com,555-480-3054,Seattle,WA,Prime,2025-03-05 20:22:18,47.9,4.002897062856615
+CUST00488,Quinn,Iverson,quinn.iverson488@example.com,555-666-9385,Miami,FL,Prime,2025-06-20 02:28:06,79.5,1.3715516394796674
+CUST00489,Hazel,Turner,hazel.turner489@example.com,555-919-6140,Portland,OR,Standard,2025-03-06 06:34:19,39.6,3.484701517266525
+CUST00490,Harper,Bennett,harper.bennett490@example.com,555-319-4802,Atlanta,GA,Prime,2024-10-13 16:27:08,71.3,2.5215832036153243
+CUST00491,Kai,Patel,kai.patel491@example.com,555-770-6042,Charlotte,NC,Prime,2025-02-10 17:26:50,91.6,1.3364893678427836
+CUST00492,Jude,Simmons,jude.simmons492@example.com,555-476-4083,Charlotte,NC,Standard,2025-05-06 15:55:11,75.3,2.5393084654527724
+CUST00493,Luca,Nguyen,luca.nguyen493@example.com,555-247-3596,Portland,OR,Standard,2024-10-11 20:41:06,70.6,1.896993049385841
+CUST00494,Zoe,Harris,zoe.harris494@example.com,555-734-3171,Atlanta,GA,Standard,2025-09-06 18:33:45,59.6,1.2021778804960352
+CUST00495,Finn,Diaz,finn.diaz495@example.com,555-993-1741,Phoenix,AZ,Standard,2025-08-27 20:21:39,68.5,7.8863209263380565
+CUST00496,Logan,Nguyen,logan.nguyen496@example.com,555-670-5468,Denver,CO,Standard,2025-06-25 15:44:02,64.2,1.714960703077476
+CUST00497,Luca,Johnson,luca.johnson497@example.com,,Los Angeles,CA,Standard,2025-10-26 01:24:06,56.2,2.821627592761962
+CUST00498,Aria,Campbell,aria.campbell498@example.com,555-634-6670,Seattle,WA,Standard,2024-10-06 11:53:15,63.7,1.3680713767591115
+CUST00499,Avery,Harris,avery.harris499@example.com,555-758-5688,Charlotte,NC,Standard,2024-04-12 21:55:45,71.0,1.811859443604723
+CUST00500,Jude,Williams,jude.williams500@example.com,555-347-4856,Denver,CO,Standard,2024-12-05 09:53:54,56.5,1.1708955729783606
+CUST00501,Mila,Foster,mila.foster501@example.com,555-393-5179,Los Angeles,CA,Business,2025-05-21 14:57:53,55.9,1.2259430419683053
+CUST00502,Mila,Diaz,mila.diaz502@example.com,555-691-2883,Atlanta,GA,Standard,2025-06-12 00:13:38,47.6,2.2182920385660565
+CUST00503,Sage,Nguyen,sage.nguyen503@example.com,555-399-8405,San Francisco,CA,Standard,2024-10-05 06:20:15,73.9,3.095613680734964
+CUST00504,Mason,Diaz,mason.diaz504@example.com,,Charlotte,NC,Standard,2024-08-04 23:13:50,76.2,9.754615067475909
+CUST00505,Finn,Turner,finn.turner505@example.com,555-769-7448,Phoenix,AZ,Prime,2024-11-10 15:46:11,71.5,1.4749764965678316
+CUST00506,Mason,Simmons,mason.simmons506@example.com,555-860-7839,Denver,CO,Standard,2025-06-27 16:20:44,82.5,1.0166008032669618
+CUST00507,Elliott,Williams,elliott.williams507@example.com,555-992-6173,Miami,FL,Business,2024-03-09 17:18:25,69.3,1.1072587617253307
+CUST00508,Sage,Turner,sage.turner508@example.com,,Houston,TX,Standard,2024-08-27 15:17:56,73.9,1.112012364812774
+CUST00509,Sage,Edwards,sage.edwards509@example.com,555-411-3619,Phoenix,AZ,Standard,2024-06-25 21:26:28,72.6,6.38725189511348
+CUST00510,Avery,Edwards,avery.edwards510@example.com,555-861-8933,Houston,TX,Standard,2025-06-29 00:40:17,66.6,1.2306588389096658
+CUST00511,Leo,Garcia,leo.garcia511@example.com,555-471-7563,San Francisco,CA,Standard,2024-11-26 02:40:23,60.0,1.2415628673547539
+CUST00512,Elliott,Johnson,elliott.johnson512@example.com,555-936-8187,Portland,OR,Prime,2024-03-26 11:10:17,100.0,4.508991337272232
+CUST00513,Mason,Simmons,mason.simmons513@example.com,555-203-6980,Austin,TX,Prime,2024-07-16 06:45:50,61.2,1.5522628623535764
+CUST00514,Nova,Owens,nova.owens514@example.com,555-335-8616,Austin,TX,Standard,2024-11-29 21:07:38,58.0,1.270881302597017
+CUST00515,Mason,Mitchell,mason.mitchell515@example.com,555-253-9936,San Francisco,CA,Business,2025-10-29 12:21:02,74.5,1.017680085429716
+CUST00516,Mila,Simmons,mila.simmons516@example.com,555-341-4781,Los Angeles,CA,Standard,2025-01-27 11:03:36,71.8,1.0563361894314807
+CUST00517,Quinn,Mitchell,quinn.mitchell517@example.com,,Charlotte,NC,Standard,2025-08-08 13:59:39,46.9,1.1459986856147855
+CUST00518,Isla,Harris,isla.harris518@example.com,555-514-7700,New York,NY,Standard,2025-05-19 12:23:51,84.8,1.1606001528437802
+CUST00519,Beau,Iverson,beau.iverson519@example.com,,Miami,FL,Standard,2025-08-17 03:20:57,66.6,1.400992873409963
+CUST00520,Mila,Kim,mila.kim520@example.com,555-927-9341,Boston,MA,Prime,2024-08-16 17:44:13,51.3,1.6539863490150755
+CUST00521,Avery,Bennett,avery.bennett521@example.com,555-366-4549,Seattle,WA,Standard,2025-09-29 20:49:45,85.8,1.1685447478105375
+CUST00522,Logan,Owens,logan.owens522@example.com,555-526-6088,Chicago,IL,Standard,2024-07-01 11:49:17,77.4,1.6189116613232133
+CUST00523,Nova,Nguyen,nova.nguyen523@example.com,555-629-1953,Chicago,IL,Standard,2024-11-06 02:01:08,49.0,1.3654623283724425
+CUST00524,Elliott,Owens,elliott.owens524@example.com,555-809-3031,Austin,TX,Standard,2025-04-10 08:00:56,94.7,2.6876056971408215
+CUST00525,Luca,Kim,luca.kim525@example.com,555-451-8565,Phoenix,AZ,Standard,2024-08-01 06:54:36,77.9,1.530724173006617
+CUST00526,Luca,Patel,luca.patel526@example.com,555-751-4568,Phoenix,AZ,Prime,2024-07-17 23:42:16,67.8,1.4752703741036632
+CUST00527,Maya,Turner,maya.turner527@example.com,555-929-4546,Charlotte,NC,Standard,2024-04-23 02:03:47,91.9,1.3079009039212952
+CUST00528,Leo,Lopez,leo.lopez528@example.com,,Chicago,IL,Standard,2024-02-02 16:26:38,70.4,1.4496682458769943
+CUST00529,Isla,Iverson,isla.iverson529@example.com,555-346-5424,Charlotte,NC,Standard,2024-12-16 06:32:35,67.6,1.2247127156344848
+CUST00530,Leo,Campbell,leo.campbell530@example.com,555-649-8251,Charlotte,NC,Standard,2025-10-22 12:55:21,58.1,1.1733189983763084
+CUST00531,Jude,Patel,jude.patel531@example.com,555-512-9055,Boston,MA,Standard,2024-06-19 14:39:39,76.7,1.6179057908328802
+CUST00532,Hazel,Turner,hazel.turner532@example.com,555-685-1630,Chicago,IL,Prime,2024-11-07 06:17:18,75.1,1.253169696095437
+CUST00533,Aria,Nguyen,aria.nguyen533@example.com,555-790-6172,Chicago,IL,Business,2025-09-19 19:36:28,68.2,1.2403093523887971
+CUST00534,Aria,Simmons,aria.simmons534@example.com,555-511-5204,Phoenix,AZ,,2025-06-07 12:10:20,56.2,5.893091704256114
+CUST00535,Leo,Simmons,leo.simmons535@example.com,555-441-6527,Boston,MA,Business,2024-02-02 13:23:32,69.9,1.9029978060374737
+CUST00536,Logan,Patel,logan.patel536@example.com,555-652-5025,Chicago,IL,,2024-12-15 21:08:33,67.0,1.325891035506795
+CUST00537,Beau,Kim,beau.kim537@example.com,555-427-4587,Denver,CO,Standard,2024-05-01 12:03:54,48.0,1.8512643023151165
+CUST00538,Zoe,Bennett,zoe.bennett538@example.com,555-597-5246,Los Angeles,CA,Prime,2024-07-06 20:17:08,45.9,2.7174933379460993
+CUST00539,Beau,Anderson,beau.anderson539@example.com,555-447-6237,Boston,MA,Prime,2024-07-06 11:57:13,76.5,9.014093682118277
+CUST00540,Kai,Edwards,kai.edwards540@example.com,555-381-5508,New York,NY,Prime,2025-02-25 08:57:05,29.0,1.5904935334065644
+CUST00541,Maya,Iverson,maya.iverson541@example.com,555-297-5248,Minneapolis,MN,Standard,2024-06-06 03:12:00,71.1,1.0327457566891978
+CUST00542,Finn,Owens,finn.owens542@example.com,555-826-8359,New York,NY,Standard,2024-07-09 22:37:15,60.8,1.4890079522170074
+CUST00543,Sage,Johnson,sage.johnson543@example.com,555-755-7710,Chicago,IL,Standard,2024-06-23 06:32:17,87.6,1.0489329729969328
+CUST00544,Luca,Anderson,luca.anderson544@example.com,555-252-4072,Chicago,IL,Standard,2024-09-15 01:11:56,60.6,6.678806842272788
+CUST00545,Finn,Edwards,finn.edwards545@example.com,555-722-8204,Austin,TX,Prime,2025-03-25 05:08:45,77.9,1.0907004461684229
+CUST00546,Mila,Williams,mila.williams546@example.com,555-665-8682,New York,NY,Standard,2024-10-12 13:53:28,62.0,1.0404600961218045
+CUST00547,Kai,Williams,kai.williams547@example.com,555-418-2381,Denver,CO,Standard,2024-08-27 06:43:30,69.7,3.61129727638093
+CUST00548,Aria,Harris,aria.harris548@example.com,555-269-6243,Boston,MA,Standard,2024-12-26 17:57:09,79.1,1.3778058676253508
+CUST00549,Hazel,Robinson,hazel.robinson549@example.com,555-731-3567,Miami,FL,Standard,2025-02-27 00:00:50,61.1,1.4929538092351682
+CUST00550,Maya,Owens,maya.owens550@example.com,,Minneapolis,MN,Standard,2024-02-09 19:32:43,82.9,1.3841845813049596
+CUST00551,Zoe,Turner,zoe.turner551@example.com,555-487-3148,Austin,TX,Standard,2025-08-21 20:59:44,53.1,4.367982757599907
+CUST00552,Kai,Simmons,kai.simmons552@example.com,555-793-7041,Seattle,WA,Standard,2025-09-07 14:22:55,72.4,1.6237218893874528
+CUST00553,Jude,Mitchell,jude.mitchell553@example.com,555-336-3295,Austin,TX,,2025-02-19 00:48:37,81.8,1.4292727858888732
+CUST00554,Sage,Harris,sage.harris554@example.com,555-588-5599,Phoenix,AZ,Standard,2025-02-01 04:06:16,77.9,1.0649700616081539
+CUST00555,Finn,Mitchell,finn.mitchell555@example.com,555-332-9536,San Francisco,CA,Standard,2025-04-18 19:21:17,96.7,5.088248571794549
+CUST00556,Isla,Garcia,isla.garcia556@example.com,555-510-4431,Miami,FL,Prime,2024-11-07 17:06:17,56.5,1.157291592146408
+CUST00557,Harper,Garcia,harper.garcia557@example.com,555-248-8880,Portland,OR,Standard,2024-09-20 13:21:30,47.3,4.643079805084018
+CUST00558,Maya,Mitchell,maya.mitchell558@example.com,555-387-9881,Charlotte,NC,Standard,2024-09-12 08:51:53,53.1,1.0278095757918917
+CUST00559,Zoe,Lopez,zoe.lopez559@example.com,555-596-8872,Portland,OR,Standard,2024-05-12 01:44:56,77.9,3.110373896539609
+CUST00560,Finn,Lopez,finn.lopez560@example.com,555-343-2492,Austin,TX,Business,2025-07-21 12:09:44,75.5,1.3659265216080538
+CUST00561,Isla,Harris,isla.harris561@example.com,555-840-8376,Boston,MA,Prime,2024-08-22 20:28:37,69.5,11.109028453019311
+CUST00562,Mila,Iverson,mila.iverson562@example.com,555-633-1289,New York,NY,Standard,2024-07-30 17:34:27,51.2,2.682274069068803
+CUST00563,Luca,Anderson,luca.anderson563@example.com,555-954-4539,Miami,FL,Standard,2025-10-08 04:14:19,79.5,1.0744652013768454
+CUST00564,Kai,Mitchell,kai.mitchell564@example.com,555-947-8835,Chicago,IL,Standard,2024-12-19 18:51:15,49.6,1.078345445117933
+CUST00565,Kai,Lopez,kai.lopez565@example.com,555-880-7198,Charlotte,NC,Business,2025-03-03 08:05:57,85.4,1.2443809949396847
+CUST00566,Harper,Turner,harper.turner566@example.com,555-737-5794,Houston,TX,Standard,2024-07-05 20:08:59,100.0,6.999217751604754
+CUST00567,Avery,Kim,avery.kim567@example.com,555-219-4490,Houston,TX,Standard,2024-07-26 07:54:37,73.5,1.6465737710115322
+CUST00568,Zoe,Johnson,zoe.johnson568@example.com,555-783-8309,Houston,TX,Business,2025-05-10 09:48:23,76.7,1.633865243576126
+CUST00569,Quinn,Bennett,quinn.bennett569@example.com,,Atlanta,GA,Prime,2024-11-14 03:14:11,60.6,2.6913073886834007
+CUST00570,Sage,Diaz,sage.diaz570@example.com,555-217-5215,Boston,MA,Standard,2024-05-04 09:48:47,40.8,1.9806960978333379
+CUST00571,Leo,Garcia,leo.garcia571@example.com,555-605-9031,San Francisco,CA,Standard,2025-07-17 21:25:40,59.0,1.9361945081674632
+CUST00572,Leo,Harris,leo.harris572@example.com,555-448-3069,Denver,CO,Standard,2024-10-14 08:44:52,51.6,2.9032873490333553
+CUST00573,Zoe,Harris,zoe.harris573@example.com,555-481-2533,Phoenix,AZ,Standard,2025-04-02 03:15:02,46.3,1.60191303742807
+CUST00574,Mason,Harris,mason.harris574@example.com,555-646-6784,New York,NY,Standard,2024-09-05 01:47:15,93.8,2.081753710613528
+CUST00575,Avery,Patel,avery.patel575@example.com,555-840-9746,New York,NY,Business,2025-01-23 06:10:19,72.1,1.3180516798627735
+CUST00576,Finn,Campbell,finn.campbell576@example.com,555-258-3225,Seattle,WA,Business,2025-06-09 15:04:00,73.7,1.5198603286129881
+CUST00577,Finn,Garcia,finn.garcia577@example.com,555-440-3246,Charlotte,NC,,2025-08-18 14:51:28,63.4,1.7159482171428775
+CUST00578,Mason,Diaz,mason.diaz578@example.com,555-860-2255,Miami,FL,Standard,2024-06-11 11:50:09,65.4,1.3216921634902743
+CUST00579,Nova,Garcia,nova.garcia579@example.com,,Charlotte,NC,Standard,2025-04-04 16:31:59,82.5,2.60644341588201
+CUST00580,Avery,Nguyen,avery.nguyen580@example.com,555-968-3037,Los Angeles,CA,Standard,2025-09-06 10:54:31,67.5,3.755875913695091
+CUST00581,Leo,Anderson,leo.anderson581@example.com,555-465-5528,Los Angeles,CA,Prime,2025-03-16 16:54:11,76.0,1.107559233612875
+CUST00582,Sage,Garcia,sage.garcia582@example.com,555-620-9916,Austin,TX,Standard,2024-05-01 10:25:33,65.1,2.7779619448994084
+CUST00583,Hazel,Anderson,hazel.anderson583@example.com,,Los Angeles,CA,Standard,2024-05-31 06:17:02,62.9,1.0387588878709881
+CUST00584,Jude,Williams,jude.williams584@example.com,555-537-6007,New York,NY,Standard,2024-06-08 14:10:36,46.9,1.139781127142884
+CUST00585,Jude,Owens,jude.owens585@example.com,555-612-5610,Denver,CO,Standard,2024-04-07 23:34:36,38.3,1.600951652040661
+CUST00586,Finn,Edwards,finn.edwards586@example.com,555-937-8266,Charlotte,NC,Standard,2025-05-26 15:14:41,64.1,2.9243271295527107
+CUST00587,Harper,Diaz,harper.diaz587@example.com,555-401-4197,Minneapolis,MN,Prime,2025-10-08 17:25:10,68.8,7.613880090767016
+CUST00588,Isla,Bennett,isla.bennett588@example.com,555-733-4692,Los Angeles,CA,Prime,2024-12-26 06:51:50,48.7,1.784835904103245
+CUST00589,Isla,Johnson,isla.johnson589@example.com,555-542-2511,Austin,TX,Standard,2025-02-16 16:05:31,67.5,1.0334202188497286
+CUST00590,Avery,Patel,avery.patel590@example.com,555-403-7666,Austin,TX,Prime,2025-06-08 09:28:02,68.8,2.3346649921505476
+CUST00591,Jude,Lopez,jude.lopez591@example.com,555-873-8061,Austin,TX,Standard,2024-10-22 14:55:14,35.7,1.1374003788273894
+CUST00592,Nova,Simmons,nova.simmons592@example.com,555-445-2229,Charlotte,NC,Prime,2024-11-27 21:36:41,54.3,1.1500922635424367
+CUST00593,Mason,Garcia,mason.garcia593@example.com,,Houston,TX,Standard,2025-02-10 09:13:23,74.1,1.0539288457550826
+CUST00594,Beau,Foster,beau.foster594@example.com,555-613-9035,San Francisco,CA,Standard,2024-08-12 16:00:13,73.8,1.4449138026450379
+CUST00595,Kai,Johnson,kai.johnson595@example.com,555-918-1024,Phoenix,AZ,Business,2024-03-10 11:56:53,50.7,1.2511762416772698
+CUST00596,Leo,Edwards,leo.edwards596@example.com,,Austin,TX,Standard,2025-01-27 19:22:08,70.4,3.1147665957769384
+CUST00597,Beau,Williams,beau.williams597@example.com,555-358-5994,Boston,MA,Standard,2025-07-09 08:08:37,83.3,2.018885796348261
+CUST00598,Quinn,Diaz,quinn.diaz598@example.com,555-227-4006,Portland,OR,Standard,2024-03-17 19:01:34,79.7,1.276198181671768
+CUST00599,Luca,Johnson,luca.johnson599@example.com,555-641-3448,Atlanta,GA,,2024-06-17 10:28:33,66.6,1.2232309363561475
+CUST00600,Leo,Kim,leo.kim600@example.com,555-674-5139,Atlanta,GA,Standard,2024-07-17 01:14:53,61.0,1.4901171467643262
